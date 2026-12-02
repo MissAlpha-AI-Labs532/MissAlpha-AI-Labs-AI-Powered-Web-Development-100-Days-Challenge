@@ -1,0 +1,359 @@
+
+/* RECOMMENDATIONS PAGE */
+
+.recommendations-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #F4F8FC;
+  color: #172B45;
+}
+
+
+/* HEADER */
+
+.recommendations-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.ai-label {
+  display: inline-block;
+  color: #0284C7;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.recommendations-header h1 {
+  color: #101D35;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.recommendations-header p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.ai-header-icon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #101D35, #285579, #38BDF8);
+  color: #FFFFFF;
+  font-size: 40px;
+  box-shadow: 0 8px 25px rgba(16, 29, 53, 0.16);
+}
+
+
+/* COMMON CARDS */
+
+.recommendation-form-card,
+.generated-plan-card,
+.learning-tips-card,
+.goal-card {
+  background: #FFFFFF;
+  padding: 25px;
+  border: 1px solid #DCE8F3;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(16, 29, 53, 0.04);
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+
+/* FORM TITLE */
+
+.form-title h2,
+.generated-plan-card h2,
+.learning-tips-card h2,
+.goal-card h2 {
+  color: #101D35;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.form-title p {
+  color: #718096;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+
+/* RECOMMENDATION FORM */
+
+.recommendation-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.recommendation-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.recommendation-field label {
+  color: #344A63;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.recommendation-field select {
+  width: 100%;
+  padding: 13px;
+  background: #FFFFFF;
+  border: 1px solid #DCE8F3;
+  border-radius: 8px;
+  outline: none;
+  color: #172B45;
+  transition: 0.3s;
+}
+
+.recommendation-field select:focus {
+  border-color: #38BDF8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.12);
+}
+
+
+/* GENERATE BUTTON */
+
+.generate-btn {
+  margin-top: 25px;
+  padding: 14px 22px;
+  background: linear-gradient(135deg, #101D35, #285579);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  background: linear-gradient(135deg, #0284C7, #38BDF8);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.18);
+}
+
+
+/* RECOMMENDATION RESULTS */
+
+.recommendation-results {
+  margin-top: 35px;
+}
+
+.result-heading h2 {
+  color: #101D35;
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.result-heading p {
+  color: #718096;
+  margin-bottom: 22px;
+  font-size: 13px;
+}
+
+
+/* RECOMMENDATION STATISTICS */
+
+.recommendation-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.recommendation-stat {
+  background: #FFFFFF;
+  padding: 22px;
+  border-radius: 13px;
+  border: 1px solid #DCE8F3;
+  transition: 0.3s;
+}
+
+.recommendation-stat:hover {
+  transform: translateY(-4px);
+  border-color: #BAE6FD;
+  box-shadow: 0 8px 20px rgba(16, 29, 53, 0.07);
+}
+
+.recommendation-stat span {
+  font-size: 25px;
+}
+
+.recommendation-stat h3 {
+  color: #0284C7;
+  font-size: 20px;
+  margin-top: 12px;
+}
+
+.recommendation-stat p {
+  color: #718096;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+
+/* GENERATED PLAN */
+
+.generated-plan-card h2,
+.learning-tips-card h2 {
+  margin-bottom: 20px;
+}
+
+.generated-session {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #EAF0F6;
+}
+
+.session-number {
+  min-width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #DDF4FF;
+  color: #0284C7;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.generated-session-info {
+  flex: 1;
+}
+
+.generated-session-info h3 {
+  font-size: 15px;
+  color: #101D35;
+  margin-bottom: 5px;
+}
+
+.generated-session-info p {
+  font-size: 12px;
+  color: #718096;
+}
+
+.session-duration {
+  color: #0284C7;
+  background: #DDF4FF;
+  padding: 8px 12px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+
+/* LEARNING TIPS */
+
+.learning-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #EAF0F6;
+}
+
+.learning-tip span {
+  background: #DDF4FF;
+  color: #0284C7;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.learning-tip p {
+  color: #344A63;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+
+/* GOAL CARD */
+
+.goal-card {
+  background: linear-gradient(135deg, #EAF7FF, #DDF4FF);
+  border: 1px solid #BAE6FD;
+}
+
+.goal-card h2 {
+  color: #101D35;
+}
+
+.goal-card p {
+  font-weight: 600;
+  color: #344A63;
+  margin-bottom: 10px;
+}
+
+.goal-card span {
+  color: #526B84;
+  font-size: 13px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  .recommendations-page {
+    padding: 18px;
+  }
+
+  .recommendations-header h1 {
+    font-size: 23px;
+  }
+
+  .recommendation-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recommendation-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-header-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 28px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .generated-session {
+    flex-wrap: wrap;
+  }
+
+  .session-duration {
+    margin-left: 53px;
+  }
+
+  .recommendation-form-card,
+  .generated-plan-card,
+  .learning-tips-card,
+  .goal-card {
+    padding: 17px;
+  }
+
+}

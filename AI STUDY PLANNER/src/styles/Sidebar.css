@@ -1,0 +1,146 @@
+
+.sidebar {
+  width: 260px;
+  min-height: calc(100vh - 75px);
+  background: #101D35;
+  padding: 25px 18px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.sidebar-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #8FA7C2;
+  letter-spacing: 1.5px;
+}
+
+.sidebar-close {
+  display: none;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 23px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  border-radius: 11px;
+  text-decoration: none;
+  color: #B4C5D9;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.sidebar-link:hover {
+  background: #1C3556;
+  color: #38BDF8;
+  transform: translateX(4px);
+}
+
+.sidebar-link.active {
+  background: #38BDF8;
+  color: #101D35;
+  font-weight: 700;
+  box-shadow: 0 5px 15px rgba(56, 189, 248, 0.2);
+}
+
+.sidebar-icon {
+  display: flex;
+  align-items: center;
+  font-size: 19px;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 30px;
+}
+
+.sidebar-tip {
+  background: linear-gradient(135deg, #1C3556, #285579);
+  border: 1px solid #416C8D;
+  color: white;
+  padding: 20px 15px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.tip-icon {
+  font-size: 24px;
+  color: #38BDF8;
+  margin-bottom: 10px;
+}
+
+.sidebar-tip h4 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.sidebar-tip p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #C4D8EA;
+}
+
+.sidebar-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #8FA7C2;
+  font-size: 12px;
+  padding: 10px 5px;
+}
+
+.sidebar-overlay {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    top: 65px;
+    left: 0;
+    bottom: 0;
+    width: 270px;
+    height: calc(100vh - 65px);
+    z-index: 200;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    overflow-y: auto;
+  }
+
+  .sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close {
+    display: flex;
+  }
+
+  .sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 65px 0 0;
+    background: rgba(16, 29, 53, 0.55);
+    z-index: 150;
+  }
+}
