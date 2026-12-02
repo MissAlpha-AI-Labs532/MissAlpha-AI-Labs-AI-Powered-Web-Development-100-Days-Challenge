@@ -1,0 +1,144 @@
+
+.listing-card {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #edf0f4;
+  border-radius: 18px;
+  transition: all 0.4s ease;
+  animation: fadeUp 0.6s ease both;
+}
+
+.listing-card:hover {
+  transform: translateY(-10px) scale(1.015);
+  box-shadow: 0 20px 45px #26364a14;
+  border-color: #b5e6d9;
+}
+
+.listing-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.listing-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  transition: transform 0.4s ease;
+}
+
+.listing-card:hover .listing-icon {
+  transform: rotate(-10deg) scale(1.12);
+}
+
+.listing-category {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 8px 12px;
+  background: #f1f5f9;
+  color: #64748b;
+  border-radius: 20px;
+}
+
+.sky {
+  background: #e2f5fc;
+  color: #389bc0;
+}
+
+.listing-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 22px;
+  font-size: 12px;
+}
+
+.listing-rating svg {
+  color: #f4b942;
+  fill: #f4b942;
+}
+
+.listing-rating span {
+  color: #94a3b8;
+}
+
+.listing-card h3 {
+  font-size: 19px;
+  margin: 14px 0 10px;
+  color: #26364a;
+}
+
+.listing-description {
+  color: #8793a3;
+  font-size: 13px;
+  line-height: 1.8;
+  min-height: 70px;
+}
+
+.listing-provider {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 20px;
+  padding-top: 17px;
+  border-top: 1px solid #edf0f4;
+}
+
+.listing-provider span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.listing-provider strong {
+  font-size: 13px;
+  color: #26364a;
+}
+
+.listing-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.listing-price {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.listing-price strong {
+  color: #319c87;
+  font-size: 20px;
+}
+
+.listing-price span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: #8793a3;
+}
+
+.listing-details-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 13px;
+  background: #ddf5ef;
+  color: #319c87;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.listing-details-btn:hover {
+  background: #48b9a2;
+  color: white;
+  transform: translateY(-3px);
+}
