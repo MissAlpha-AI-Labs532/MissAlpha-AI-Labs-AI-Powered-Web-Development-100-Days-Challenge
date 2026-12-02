@@ -1,0 +1,1293 @@
+/* =====================================================
+   LEARNSTACK - INTERVIEW PAGE
+   ===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #050b16;
+    color: #ffffff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* =====================================================
+   INTERVIEW HERO
+   ===================================================== */
+
+.interview-hero {
+    position: relative;
+    min-height: 520px;
+    padding: 150px 8% 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(0, 140, 255, 0.15),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(150, 70, 255, 0.15),
+            transparent 35%
+        ),
+        #050b16;
+}
+
+.interview-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+    pointer-events: none;
+}
+
+.glow-one {
+    width: 300px;
+    height: 300px;
+    background: rgba(0, 132, 255, 0.18);
+    top: 80px;
+    left: -100px;
+}
+
+.glow-two {
+    width: 300px;
+    height: 300px;
+    background: rgba(132, 60, 255, 0.16);
+    right: -100px;
+    bottom: 20px;
+}
+
+.interview-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.interview-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 18px;
+    border: 1px solid rgba(80, 170, 255, 0.35);
+    border-radius: 50px;
+    background: rgba(30, 100, 180, 0.12);
+    color: #76c8ff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    box-shadow: 0 0 25px rgba(0, 130, 255, 0.12);
+    animation: badgeGlow 2.5s infinite alternate;
+}
+
+.interview-hero h1 {
+    margin-top: 25px;
+    margin-bottom: 20px;
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 800;
+    line-height: 1.05;
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #82d8ff,
+        #9b7bff
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.interview-hero p {
+    max-width: 720px;
+    margin: auto;
+    color: #aebbd0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+@keyframes badgeGlow {
+    from {
+        box-shadow: 0 0 15px rgba(0, 130, 255, 0.08);
+    }
+
+    to {
+        box-shadow: 0 0 30px rgba(0, 130, 255, 0.25);
+    }
+}
+
+/* =====================================================
+   INTERVIEW SECTION
+   ===================================================== */
+
+.interview-section {
+    position: relative;
+    padding: 80px 8%;
+    background: #050b16;
+}
+
+.interview-category-box {
+    max-width: 1100px;
+    margin: 0 auto 50px;
+    padding: 35px;
+    border: 1px solid rgba(130, 170, 220, 0.14);
+    border-radius: 24px;
+    background: linear-gradient(
+        145deg,
+        rgba(15, 28, 50, 0.9),
+        rgba(7, 16, 30, 0.9)
+    );
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.category-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.category-icon {
+    color: #65c8ff;
+    font-size: 26px;
+    text-shadow: 0 0 15px rgba(50, 180, 255, 0.5);
+}
+
+.interview-category-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+}
+
+.interview-category {
+    padding: 14px 10px;
+    border: 1px solid rgba(120, 170, 220, 0.15);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.025);
+    color: #aebbd0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.interview-category:hover {
+    color: #ffffff;
+    border-color: rgba(75, 180, 255, 0.5);
+    background: rgba(30, 120, 200, 0.1);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 130, 255, 0.1);
+}
+
+.interview-category.active {
+    color: #ffffff;
+    border-color: #4bbcff;
+    background: linear-gradient(
+        135deg,
+        rgba(30, 140, 220, 0.25),
+        rgba(110, 70, 230, 0.2)
+    );
+    box-shadow:
+        0 0 20px rgba(40, 160, 255, 0.18),
+        inset 0 0 20px rgba(80, 120, 255, 0.05);
+}
+
+/* =====================================================
+   INTERVIEW CONTAINER
+   ===================================================== */
+
+.interview-container {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px;
+    border: 1px solid rgba(120, 170, 220, 0.14);
+    border-radius: 28px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(16, 30, 52, 0.95),
+            rgba(6, 14, 27, 0.96)
+        );
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.45),
+        0 0 50px rgba(0, 110, 255, 0.04);
+}
+
+/* =====================================================
+   INTERVIEW HEADER
+   ===================================================== */
+
+.interview-header {
+    margin-bottom: 35px;
+}
+
+.interview-topic {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.small-label {
+    color: #65c8ff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.question-counter {
+    color: #aebbd0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.interview-progress {
+    width: 100%;
+    height: 7px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.interview-progress-bar {
+    width: 10%;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(
+        90deg,
+        #20bfff,
+        #7867ff
+    );
+    box-shadow: 0 0 15px rgba(50, 170, 255, 0.4);
+    transition: width 0.4s ease;
+}
+
+/* =====================================================
+   QUESTION
+   ===================================================== */
+
+.interview-question {
+    margin-top: 35px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(120, 170, 220, 0.1);
+}
+
+.question-label {
+    margin-bottom: 14px;
+    color: #6ccfff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#questionText {
+    margin: 0;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* =====================================================
+   ANSWER
+   ===================================================== */
+
+.answer-container {
+    margin-top: 25px;
+    padding: 25px;
+    border: 1px solid rgba(80, 180, 255, 0.15);
+    border-radius: 18px;
+    background: rgba(20, 120, 200, 0.06);
+    animation: answerAppear 0.35s ease;
+}
+
+.answer-header {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 12px;
+    color: #6dd1ff;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+#answerText {
+    margin: 0;
+    color: #b8c5d8;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+@keyframes answerAppear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================================
+   ACTION BUTTONS
+   ===================================================== */
+
+.interview-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.show-answer-btn,
+.next-interview-btn {
+    border: none;
+    border-radius: 12px;
+    padding: 13px 22px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.show-answer-btn {
+    color: #72d3ff;
+    border: 1px solid rgba(80, 190, 255, 0.35);
+    background: rgba(30, 140, 210, 0.1);
+}
+
+.show-answer-btn:hover {
+    color: #ffffff;
+    background: rgba(30, 150, 230, 0.2);
+    box-shadow: 0 0 25px rgba(30, 160, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.next-interview-btn {
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #1597df,
+        #6759e8
+    );
+    box-shadow: 0 10px 25px rgba(50, 100, 240, 0.2);
+}
+
+.next-interview-btn:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 15px 30px rgba(50, 100, 240, 0.3),
+        0 0 25px rgba(70, 150, 255, 0.15);
+}
+
+/* =====================================================
+   RESULT
+   ===================================================== */
+
+.interview-result {
+    display: none;
+    max-width: 700px;
+    margin: 40px auto 0;
+    padding: 45px 30px;
+    text-align: center;
+    border: 1px solid rgba(100, 180, 255, 0.15);
+    border-radius: 25px;
+    background:
+        radial-gradient(
+            circle at top,
+            rgba(40, 130, 230, 0.12),
+            transparent 55%
+        ),
+        rgba(10, 20, 36, 0.95);
+}
+
+.interview-result.show {
+    display: block;
+    animation: resultShow 0.5s ease;
+}
+
+.result-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 30px;
+    background: linear-gradient(
+        135deg,
+        #1597df,
+        #7659e8
+    );
+    box-shadow: 0 0 35px rgba(70, 140, 255, 0.25);
+}
+
+.result-label {
+    color: #6ccfff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.result-score {
+    margin: 10px 0;
+    color: #ffffff;
+    font-size: 45px;
+    font-weight: 800;
+}
+
+.result-message {
+    margin-bottom: 25px;
+    color: #aebbd0;
+    line-height: 1.7;
+}
+
+.restart-interview-btn {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    background: linear-gradient(
+        135deg,
+        #1597df,
+        #6759e8
+    );
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.restart-interview-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(70, 120, 255, 0.25);
+}
+
+@keyframes resultShow {
+    from {
+        opacity: 0;
+        transform: scale(0.96) translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* =====================================================
+   INTERVIEW TIPS
+   ===================================================== */
+
+.interview-tips {
+    padding: 90px 8%;
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            rgba(70, 70, 180, 0.07),
+            transparent 50%
+        ),
+        #050b16;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin-bottom: 12px;
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.section-heading p {
+    margin: 0;
+    color: #8f9db2;
+}
+
+.tips-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.tip-card {
+    padding: 30px 22px;
+    text-align: center;
+    border: 1px solid rgba(120, 170, 220, 0.12);
+    border-radius: 20px;
+    background: linear-gradient(
+        145deg,
+        rgba(18, 32, 54, 0.8),
+        rgba(7, 15, 28, 0.9)
+    );
+    transition: all 0.35s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(70, 180, 255, 0.35);
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.35),
+        0 0 25px rgba(30, 130, 255, 0.08);
+}
+
+.tip-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    color: #6bcfff;
+    font-size: 24px;
+    background: rgba(40, 150, 230, 0.1);
+    border: 1px solid rgba(70, 170, 255, 0.15);
+}
+
+.tip-card h4 {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.tip-card p {
+    margin: 0;
+    color: #8f9db2;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+.interview-footer {
+    padding: 60px 8% 25px;
+    border-top: 1px solid rgba(120, 170, 220, 0.08);
+    background: #030811;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-content h3 {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.footer-content p {
+    max-width: 450px;
+    margin: 0;
+    color: #7f8ca0;
+    line-height: 1.7;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #8f9db2;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #66cfff;
+}
+
+.footer-bottom {
+    max-width: 1100px;
+    margin: 35px auto 0;
+    padding-top: 20px;
+    text-align: center;
+    border-top: 1px solid rgba(120, 170, 220, 0.08);
+    color: #68758a;
+    font-size: 13px;
+}
+
+/* =====================================================
+   RESPONSIVE - 991px
+   ===================================================== */
+
+@media (max-width: 991px) {
+
+    .interview-hero {
+        min-height: 470px;
+        padding: 130px 6% 70px;
+    }
+
+    .interview-section {
+        padding: 70px 6%;
+    }
+
+    .interview-category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE - 767px
+   ===================================================== */
+
+@media (max-width: 767px) {
+
+    .interview-hero {
+        padding: 120px 5% 60px;
+    }
+
+    .interview-hero h1 {
+        font-size: 42px;
+    }
+
+    .interview-hero p {
+        font-size: 15px;
+    }
+
+    .interview-section {
+        padding: 55px 5%;
+    }
+
+    .interview-category-box {
+        padding: 25px 18px;
+    }
+
+    .interview-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .interview-container {
+        padding: 25px 18px;
+        border-radius: 20px;
+    }
+
+    .interview-topic {
+        gap: 10px;
+    }
+
+    #questionText {
+        font-size: 21px;
+    }
+
+    .interview-question {
+        padding: 22px;
+    }
+
+    .interview-actions {
+        flex-direction: column;
+    }
+
+    .show-answer-btn,
+    .next-interview-btn {
+        width: 100%;
+    }
+
+    .interview-tips {
+        padding: 65px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .interview-footer {
+        padding: 50px 5% 20px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE - 480px
+   ===================================================== */
+
+@media (max-width: 480px) {
+
+    .interview-hero {
+        min-height: 430px;
+        padding: 110px 20px 50px;
+    }
+
+    .interview-badge {
+        font-size: 11px;
+        padding: 8px 13px;
+    }
+
+    .interview-hero h1 {
+        font-size: 34px;
+    }
+
+    .interview-hero p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .interview-section {
+        padding: 45px 15px;
+    }
+
+    .category-heading {
+        font-size: 20px;
+    }
+
+    .interview-category {
+        padding: 12px 7px;
+        font-size: 12px;
+    }
+
+    .interview-container {
+        padding: 20px 14px;
+    }
+
+    .interview-topic {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .interview-question {
+        padding: 18px;
+    }
+
+    #questionText {
+        font-size: 19px;
+    }
+
+    #answerText {
+        font-size: 14px;
+    }
+
+    .answer-container {
+        padding: 18px;
+    }
+
+    .result-score {
+        font-size: 38px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .tip-card {
+        padding: 25px 18px;
+    }
+}
+
+/* =========================================
+   GLOBAL FLOATING ACTION BUTTONS
+========================================= */
+
+.global-floating-actions {
+    position: fixed;
+
+    right: 22px;
+    bottom: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 13px;
+
+    z-index: 9999;
+}
+
+
+/* Common Button */
+
+.global-float-btn {
+    position: relative;
+
+    width: 52px;
+    height: 52px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 21px;
+
+    cursor: pointer;
+
+    backdrop-filter: blur(12px);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    animation: globalFloatGlow 2.5s infinite;
+}
+
+
+/* WhatsApp */
+
+.global-whatsapp {
+    background: rgba(25, 200, 100, 0.15);
+
+    border-color: rgba(40, 220, 120, 0.4);
+
+    box-shadow:
+        0 0 18px rgba(30, 220, 110, 0.25);
+}
+
+
+/* Call */
+
+.global-call {
+    background: rgba(40, 160, 255, 0.15);
+
+    border-color: rgba(60, 190, 255, 0.4);
+
+    box-shadow:
+        0 0 18px rgba(40, 170, 255, 0.25);
+}
+
+
+/* Top */
+
+.global-top {
+    background: rgba(125, 90, 255, 0.15);
+
+    border-color: rgba(140, 110, 255, 0.4);
+
+    box-shadow:
+        0 0 18px rgba(120, 90, 255, 0.25);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform: translateY(20px);
+}
+
+.global-top.show {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: translateY(0);
+}
+
+
+/* Hover */
+
+.global-float-btn:hover {
+    transform: translateY(-5px) scale(1.08);
+
+    color: #ffffff;
+}
+
+
+/* WhatsApp Hover */
+
+.global-whatsapp:hover {
+    box-shadow:
+        0 0 15px rgba(30, 220, 110, 0.4),
+        0 0 35px rgba(30, 220, 110, 0.3);
+}
+
+
+/* Call Hover */
+
+.global-call:hover {
+    box-shadow:
+        0 0 15px rgba(40, 170, 255, 0.4),
+        0 0 35px rgba(40, 170, 255, 0.3);
+}
+
+
+/* Top Hover */
+
+.global-top:hover {
+    box-shadow:
+        0 0 15px rgba(120, 90, 255, 0.4),
+        0 0 35px rgba(120, 90, 255, 0.3);
+}
+
+
+/* =========================================
+   TOOLTIP
+========================================= */
+
+.global-float-btn span {
+    position: absolute;
+
+    right: 65px;
+
+    top: 50%;
+
+    transform: translateY(-50%) translateX(10px);
+
+    padding: 7px 12px;
+
+    border-radius: 7px;
+
+    white-space: nowrap;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    color: #ffffff;
+
+    background: rgba(10, 18, 32, 0.95);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: 0.3s ease;
+
+    pointer-events: none;
+}
+
+.global-float-btn:hover span {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: translateY(-50%) translateX(0);
+}
+
+
+/* =========================================
+   GLOW ANIMATION
+========================================= */
+
+@keyframes globalFloatGlow {
+
+    0%,
+    100% {
+        filter: brightness(1);
+    }
+
+    50% {
+        filter: brightness(1.2);
+    }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .global-floating-actions {
+        right: 15px;
+
+        bottom: 18px;
+
+        gap: 10px;
+    }
+
+    .global-float-btn {
+        width: 47px;
+
+        height: 47px;
+
+        font-size: 18px;
+    }
+
+    /* Hide tooltip on mobile */
+
+    .global-float-btn span {
+        display: none;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .global-floating-actions {
+        right: 12px;
+
+        bottom: 15px;
+    }
+
+    .global-float-btn {
+        width: 44px;
+
+        height: 44px;
+
+        font-size: 17px;
+    }
+}
+/* ================================
+   GLOBAL FLOATING BUTTONS
+================================ */
+
+.global-floating-actions {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    z-index: 9999;
+}
+
+/* Common Button */
+.global-float-btn {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    font-size: 23px;
+    cursor: pointer;
+
+    animation: floatingButton 3s ease-in-out infinite;
+
+    transition: all 0.35s ease;
+}
+
+/* Floating Animation */
+@keyframes floatingButton {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* WhatsApp */
+.global-whatsapp {
+    background: #25d366;
+    box-shadow:
+        0 0 10px rgba(37, 211, 102, 0.7),
+        0 0 25px rgba(37, 211, 102, 0.5),
+        0 0 45px rgba(37, 211, 102, 0.3);
+
+    animation:
+        floatingButton 3s ease-in-out infinite,
+        whatsappPulse 2s infinite;
+}
+
+/* WhatsApp Pulse */
+@keyframes whatsappPulse {
+    0% {
+        box-shadow:
+            0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+
+    70% {
+        box-shadow:
+            0 0 0 18px rgba(37, 211, 102, 0);
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Call */
+.global-call {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+
+    box-shadow:
+        0 0 10px rgba(0, 242, 254, 0.8),
+        0 0 25px rgba(79, 172, 254, 0.6),
+        0 0 45px rgba(0, 242, 254, 0.3);
+
+    animation:
+        floatingButton 3s ease-in-out infinite 0.5s,
+        callGlow 2s infinite;
+}
+
+/* Call Glow */
+@keyframes callGlow {
+    0% {
+        box-shadow:
+            0 0 8px rgba(0, 242, 254, 0.6);
+    }
+
+    50% {
+        box-shadow:
+            0 0 30px rgba(0, 242, 254, 0.9),
+            0 0 55px rgba(79, 172, 254, 0.5);
+    }
+
+    100% {
+        box-shadow:
+            0 0 8px rgba(0, 242, 254, 0.6);
+    }
+}
+
+/* Icon Animation */
+.global-whatsapp i,
+.global-call i {
+    animation: iconBounce 1.5s ease-in-out infinite;
+}
+
+@keyframes iconBounce {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+/* Hover */
+.global-float-btn:hover {
+    transform: scale(1.15) translateY(-5px);
+    color: #fff;
+}
+
+/* Tooltip */
+.global-float-btn span {
+    position: absolute;
+    right: 70px;
+    background: #0b1424;
+    color: #fff;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(10px);
+
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.global-float-btn:hover span {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+/* Top Button */
+.global-top {
+    background: linear-gradient(135deg, #7c3aed, #2563eb);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+
+    box-shadow:
+        0 0 15px rgba(124, 58, 237, 0.6),
+        0 0 30px rgba(37, 99, 235, 0.4);
+}
+
+.global-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Top Hover */
+.global-top:hover {
+    box-shadow:
+        0 0 20px rgba(124, 58, 237, 0.9),
+        0 0 45px rgba(37, 99, 235, 0.7);
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 767px) {
+
+    .global-floating-actions {
+        right: 15px;
+        bottom: 18px;
+        gap: 10px;
+    }
+
+    .global-float-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+    .global-float-btn span {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .global-floating-actions {
+        right: 12px;
+        bottom: 15px;
+    }
+
+    .global-float-btn {
+        width: 46px;
+        height: 46px;
+        font-size: 18px;
+    }
+}

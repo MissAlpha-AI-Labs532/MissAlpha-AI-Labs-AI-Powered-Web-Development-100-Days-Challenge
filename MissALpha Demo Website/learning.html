@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title> Learning</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Learning CSS -->
+    <link rel="stylesheet" href="css/learning.css">
+
+</head>
+
+
+<body class="learning-page">
+
+
+<!-- ========================================
+     NAVBAR
+======================================== -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <span>Miss</span>Alpha
+        </a>
+
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar">
+
+            <i class="bi bi-list"></i>
+
+        </button>
+
+
+        <div
+            class="collapse navbar-collapse"
+            id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="course.html">
+                        Courses
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="roadmap.html">
+                        Roadmaps
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="practice.html">
+                        Practice
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="interview.html">
+                        Interview
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="notes.html">
+                        Notes
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <a
+                href="dashboard.html"
+                class="btn get-started-btn ms-lg-4">
+
+                Dashboard
+
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ========================================
+     MAIN LEARNING AREA
+======================================== -->
+
+<main class="learning-wrapper">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+
+            <!-- ====================================
+                 LESSON CONTENT
+            ==================================== -->
+
+            <div class="col-lg-8">
+
+                <div class="lesson-card">
+
+
+                    <!-- Lesson Header -->
+
+                    <div class="lesson-top">
+
+                        <div>
+
+                            <div
+                                class="lesson-category"
+                                id="lessonCategory">
+
+                                Course
+
+                            </div>
+
+
+                            <h1 id="lessonTitle">
+
+                                Loading Lesson...
+
+                            </h1>
+
+
+                            <p
+                                id="lessonSubtitle"
+                                class="lesson-subtitle">
+
+                                Loading...
+
+                            </p>
+
+                        </div>
+
+
+                        <div class="lesson-number">
+
+                            <span id="unitNumber">
+                                Unit 1
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Progress -->
+
+                    <div class="lesson-progress-wrapper">
+
+                        <div class="progress-info">
+
+                            <span>
+                                Course Progress
+                            </span>
+
+                            <span id="progressText">
+                                1 / 3
+                            </span>
+
+                        </div>
+
+
+                        <div class="progress">
+
+                            <div
+                                id="lessonProgress"
+                                class="progress-bar"
+                                role="progressbar">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Lesson Content -->
+
+                    <div
+                        id="lessonContent"
+                        class="lesson-content">
+
+                        <p>
+                            Loading lesson content...
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- Code Example -->
+
+                    <div class="code-section">
+
+                        <div class="code-header">
+
+                            <div>
+
+                                <i class="bi bi-code-slash"></i>
+
+                                Code Example
+
+                            </div>
+
+
+                            <button
+                                class="copy-btn"
+                                onclick="copyCode()">
+
+                                <i class="bi bi-clipboard"></i>
+
+                                Copy
+
+                            </button>
+
+                        </div>
+
+
+                        <pre><code
+                            id="codeExample">Loading code...</code></pre>
+
+                    </div>
+
+
+
+                    <!-- Lesson Actions -->
+
+                    <div class="lesson-actions">
+
+                        <button
+                            class="lesson-btn notes-btn"
+                            onclick="openNotes()">
+
+                            <i class="bi bi-journal-text"></i>
+
+                            Take Notes
+
+                        </button>
+
+
+                        <button
+                            class="lesson-btn complete-btn"
+                            onclick="markComplete()">
+
+                            <i class="bi bi-check-circle"></i>
+
+                            Mark Complete
+
+                        </button>
+
+                    </div>
+
+
+
+                    <!-- Navigation -->
+
+                    <div class="lesson-navigation">
+
+                        <button
+                            class="navigation-btn"
+                            onclick="previousUnit()">
+
+                            <i class="bi bi-arrow-left"></i>
+
+                            Previous
+
+                        </button>
+
+
+                        <button
+                            class="navigation-btn next"
+                            onclick="nextUnit()">
+
+                            Next
+
+                            <i class="bi bi-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ====================================
+                 SIDEBAR
+            ==================================== -->
+
+            <div class="col-lg-4">
+
+                <aside class="learning-sidebar">
+
+
+                    <!-- Course Box -->
+
+                    <div class="sidebar-box">
+
+                        <div class="sidebar-heading">
+
+                            <i class="bi bi-book"></i>
+
+                            <span>Current Course</span>
+
+                        </div>
+
+
+                        <h3 id="sidebarCourse">
+
+                            Loading Course...
+
+                        </h3>
+
+                    </div>
+
+
+
+                    <!-- Units -->
+
+                    <div class="sidebar-box">
+
+                        <div class="sidebar-heading">
+
+                            <i class="bi bi-list-check"></i>
+
+                            <span>Course Units</span>
+
+                        </div>
+
+
+                        <div
+                            id="sidebarUnits"
+                            class="unit-list">
+
+                            <!-- Units generated by JS -->
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Help Box -->
+
+                    <div class="help-box">
+
+                        <div class="help-icon">
+
+                            <i class="bi bi-lightbulb"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h4>
+                                Keep Learning!
+                            </h4>
+
+                            <p>
+                                Complete each unit and build
+                                your skills step by step.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+
+<!-- ========================================
+     NOTES MODAL
+======================================== -->
+
+<div
+    id="notesModal"
+    class="notes-modal">
+
+    <div class="notes-modal-content">
+
+
+        <div class="notes-modal-header">
+
+            <div>
+
+                <i class="bi bi-journal-text"></i>
+
+                <h3>
+                    My Notes
+                </h3>
+
+            </div>
+
+
+            <button
+                onclick="
+                    document
+                    .getElementById('notesModal')
+                    .classList.remove('show')
+                ">
+
+                <i class="bi bi-x-lg"></i>
+
+            </button>
+
+        </div>
+
+
+        <textarea
+            id="notesInput"
+            placeholder="Write your notes here...">
+        </textarea>
+
+
+        <div class="notes-modal-actions">
+
+            <button
+                class="cancel-note"
+                onclick="
+                    document
+                    .getElementById('notesModal')
+                    .classList.remove('show')
+                ">
+
+                Cancel
+
+            </button>
+
+
+            <button
+                class="save-note"
+                onclick="saveNotes()">
+
+                <i class="bi bi-save"></i>
+
+                Save Notes
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ========================================
+     FOOTER
+======================================== -->
+
+<footer class="learning-footer">
+
+    <div class="container">
+
+        <div class="footer-content">
+
+            <div>
+
+                <h3>
+                    <span>Miss</span>Alpha
+                </h3>
+
+                <p>
+                    Learn. Build. Get Hired.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <p>
+                    © 2026 manusharma.
+                    All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<!-- Main JS -->
+
+<script src="js/script.js"></script>
+
+
+<!-- Learning JS -->
+
+<script src="js/learning.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Practice</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Practice CSS -->
+    <link rel="stylesheet" href="css/practice.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid px-4 px-lg-5">
+
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-mortarboard-fill"></i>
+                MisAlpha
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="course.html">
+                            Courses
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="roadmap.html">
+                            Roadmaps
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="practice.html">
+                            Practice
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="interview.html">
+                            Interview
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="notes.html">
+                            Notes
+                        </a>
+                    </li>
+
+                </ul>
+
+                <div class="navbar-actions">
+
+                    <!-- <a href="login.html" class="login-btn">
+                        Login
+                    </a> -->
+
+                    <a href="login.html" class="get-started-btn">
+                        Dashboard
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ================= PRACTICE HERO ================= -->
+
+    <section class="practice-hero">
+
+        <div class="practice-glow glow-one"></div>
+        <div class="practice-glow glow-two"></div>
+
+        <div class="container">
+
+            <div class="practice-hero-content">
+
+                <div class="practice-badge">
+                    <i class="bi bi-lightning-charge-fill"></i>
+                    PRACTICE & IMPROVE
+                </div>
+
+                <h1>
+                    Test Your
+                    <span>Knowledge</span>
+                </h1>
+
+                <p>
+                    Practice technical questions, improve your concepts
+                    and prepare yourself for real interviews.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PRACTICE SECTION ================= -->
+
+    <section class="practice-section">
+
+        <div class="container">
+
+            <!-- Category Selection -->
+
+            <div class="practice-category-box">
+
+                <div class="category-heading">
+
+                    <div class="category-icon">
+                        <i class="bi bi-grid-3x3-gap-fill"></i>
+                    </div>
+
+                    <div>
+                        <h3>Choose a Practice Topic</h3>
+
+                        <p>
+                            Select a topic and start solving questions.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="category-grid">
+
+                    <button
+                        class="practice-category active"
+                        data-category="html"
+                    >
+                        <i class="bi bi-filetype-html"></i>
+                        <span>HTML</span>
+                    </button>
+
+
+                    <button
+                        class="practice-category"
+                        data-category="css"
+                    >
+                        <i class="bi bi-filetype-css"></i>
+                        <span>CSS</span>
+                    </button>
+
+
+                    <button
+                        class="practice-category"
+                        data-category="javascript"
+                    >
+                        <i class="bi bi-filetype-js"></i>
+                        <span>JavaScript</span>
+                    </button>
+
+
+                    <button
+                        class="practice-category"
+                        data-category="python"
+                    >
+                        <i class="bi bi-code-slash"></i>
+                        <span>Python</span>
+                    </button>
+
+
+                    <button
+                        class="practice-category"
+                        data-category="react"
+                    >
+                        <i class="bi bi-braces"></i>
+                        <span>React</span>
+                    </button>
+
+
+                    <button
+                        class="practice-category"
+                        data-category="database"
+                    >
+                        <i class="bi bi-database-fill"></i>
+                        <span>Database</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= QUIZ BOX ================= -->
+
+            <div class="quiz-container" id="quizContainer">
+
+                <!-- Quiz Header -->
+
+                <div class="quiz-header">
+
+                    <div class="quiz-topic">
+
+                        <span class="small-label">
+                            CURRENT TOPIC
+                        </span>
+
+                        <h3 id="quizCategory">
+                            HTML Practice
+                        </h3>
+
+                    </div>
+
+
+                    <div class="question-counter">
+
+                        <span id="currentQuestion">
+                            1
+                        </span>
+
+                        /
+
+                        <span id="totalQuestions">
+                            5
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Progress -->
+
+                <div class="quiz-progress">
+
+                    <div
+                        class="quiz-progress-bar"
+                        id="quizProgressBar"
+                    ></div>
+
+                </div>
+
+
+                <!-- Question -->
+
+                <div class="question-box">
+
+                    <span class="question-label">
+                        QUESTION
+                    </span>
+
+                    <h2 id="questionText">
+                        What does HTML stand for?
+                    </h2>
+
+                </div>
+
+
+                <!-- Options -->
+
+                <div
+                    class="options-container"
+                    id="optionsContainer"
+                >
+
+                    <!-- JavaScript will add options here -->
+
+                </div>
+
+
+                <!-- Quiz Actions -->
+
+                <div class="quiz-actions">
+
+                    <button
+                        class="next-btn"
+                        id="nextBtn"
+                    >
+                        Next Question
+                        <i class="bi bi-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= RESULT BOX ================= -->
+
+            <div
+                class="result-container"
+                id="resultContainer"
+            >
+
+                <div class="result-icon">
+
+                    <i class="bi bi-trophy-fill"></i>
+
+                </div>
+
+                <span class="result-label">
+                    QUIZ COMPLETED
+                </span>
+
+                <h2>
+                    Great Job!
+                </h2>
+
+                <p>
+                    You have completed the practice quiz.
+                </p>
+
+
+                <div class="score-box">
+
+                    <span>Your Score</span>
+
+                    <strong id="finalScore">
+                        0 / 5
+                    </strong>
+
+                </div>
+
+
+                <div class="result-message" id="resultMessage">
+                    Keep practicing and improve your score!
+                </div>
+
+
+                <button
+                    class="restart-btn"
+                    id="restartBtn"
+                >
+                    <i class="bi bi-arrow-clockwise"></i>
+                    Try Again
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="practice-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div>
+
+                    <h4>
+                        <i class="bi bi-mortarboard-fill"></i>
+                        MisAlpha
+                    </h4>
+
+                    <p>
+                        Learn. Build. Get Hired.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <a href="course.html">
+                        Courses
+                    </a>
+
+                    <a href="roadmap.html">
+                        Roadmaps
+                    </a>
+
+                    <a href="practice.html">
+                        Practice
+                    </a>
+
+                    <a href="notes.html">
+                        Notes
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 ManuSharma. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+<!-- ===============================
+     FLOATING WHATSAPP + CALL
+================================ -->
+
+<div class="global-floating-actions">
+
+    <!-- WhatsApp -->
+    <a
+        href="https://wa.me/916397420287"
+        class="global-float-btn global-whatsapp"
+        target="_blank"
+        aria-label="WhatsApp">
+
+        <i class="bi bi-whatsapp"></i>
+
+        <span>WhatsApp</span>
+
+    </a>
+
+
+    <!-- Call -->
+    <a
+        href="tel:+916397420287"
+        class="global-float-btn global-call"
+        aria-label="Call">
+
+        <i class="bi bi-telephone-fill"></i>
+
+        <span>Call</span>
+
+    </a>
+
+
+    <!-- Top -->
+    <button
+        id="globalTopBtn"
+        class="global-float-btn global-top"
+        aria-label="Go to top">
+
+        <i class="bi bi-arrow-up"></i>
+
+        <span>Top</span>
+
+    </button>
+
+</div>
+
+    <!-- Bootstrap JS -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
+
+
+    <!-- Main JS -->
+
+    <script src="js/script.js"></script>
+
+
+    <!-- Practice JS -->
+
+    <script src="js/practice.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Details</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Course Details CSS -->
+    <link rel="stylesheet" href="css/course-details.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================================
+         NAVBAR
+    ======================================== -->
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                Mis<span>Alpha</span>
+            </a>
+
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <div
+                class="collapse navbar-collapse"
+                id="navbarNav">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="index.html">
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link active"
+                            href="course.html">
+
+                            Courses
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="roadmap.html">
+
+                            Roadmaps
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="practice.html">
+
+                            Practice
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="interview.html">
+
+                            Interview
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="notes.html">
+
+                            Notes
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+
+                        <a
+                            href="login.html"
+                            class="login-btn">
+
+                            Login
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+
+                        <a
+                            href="login.html"
+                            class="get-started-btn">
+
+                            Get Started
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ========================================
+         COURSE DETAIL HERO
+    ======================================== -->
+
+    <section class="course-detail-hero">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+
+                <!-- LEFT CONTENT -->
+
+                <div class="col-lg-7">
+
+
+                    <!-- Dynamic Category -->
+
+                    <div
+                        class="course-detail-badge"
+                        id="courseCategory">
+
+                        <i class="bi bi-book"></i>
+
+                        Course
+
+                    </div>
+
+
+                    <!-- Dynamic Title -->
+
+                    <h1 id="courseTitle">
+
+                        Course Title
+
+                    </h1>
+
+
+                    <!-- Dynamic Description -->
+
+                    <p id="courseDescription">
+
+                        Course description will appear here.
+
+                    </p>
+
+
+                    <!-- COURSE META -->
+
+                    <div class="course-meta">
+
+
+                        <div class="course-meta-item">
+
+                            <i class="bi bi-play-circle"></i>
+
+                            <span id="courseUnits">
+
+                                10 Units
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="course-meta-item">
+
+                            <i class="bi bi-clock"></i>
+
+                            <span id="courseDuration">
+
+                                10 Hours
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="course-meta-item">
+
+                            <i class="bi bi-bar-chart"></i>
+
+                            <span id="courseLevel">
+
+                                Beginner
+
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- RIGHT COURSE CARD -->
+
+                <div class="col-lg-5">
+
+
+                    <div class="course-price-card">
+
+
+                        <!-- Dynamic Icon -->
+
+                        <div
+                            class="course-icon-large"
+                            id="courseIcon">
+
+                            <i class="bi bi-code-slash"></i>
+
+                        </div>
+
+
+                        <div class="course-price">
+
+                            Free
+
+                        </div>
+
+
+                        <p>
+
+                            Start learning today
+
+                        </p>
+
+
+                        <!-- Start Learning -->
+
+                        <button
+                            class="start-course-btn"
+                            id="startLearningBtn">
+
+                            Start Learning
+
+                            <i class="bi bi-arrow-right"></i>
+
+                        </button>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         COURSE CONTENT
+    ======================================== -->
+
+    <section class="course-content-section">
+
+        <div class="container">
+
+
+            <!-- ==================================
+                 WHAT YOU WILL LEARN
+            ================================== -->
+
+            <div class="section-title">
+
+                <h2>
+
+                    What You'll Learn
+
+                </h2>
+
+                <p>
+
+                    Build strong fundamentals and practical skills.
+
+                </p>
+
+            </div>
+
+
+            <div
+                class="content-box">
+
+
+                <div
+                    class="learning-grid"
+                    id="learningGrid">
+
+
+                    <!-- Dynamic cards will come here -->
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ==================================
+                 COURSE UNITS
+            ================================== -->
+
+            <div class="row g-4">
+
+
+                <!-- MAIN UNITS -->
+
+                <div class="col-lg-8">
+
+
+                    <div class="section-title">
+
+                        <h2>
+
+                            Course Units
+
+                        </h2>
+
+                        <p>
+
+                            Complete all units to become
+                            job ready.
+
+                        </p>
+
+                    </div>
+
+
+                    <div
+                        class="content-box">
+
+                        <div
+                            class="unit-container"
+                            id="unitContainer">
+
+
+                            <!-- Dynamic units -->
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ==================================
+                     SIDEBAR
+                ================================== -->
+
+                <div class="col-lg-4">
+
+
+                    <!-- FEATURES -->
+
+                    <div class="sidebar-box">
+
+
+                        <h3>
+
+                            Course Features
+
+                        </h3>
+
+
+                        <div class="feature-row">
+
+                            <i class="bi bi-play-circle"></i>
+
+                            <span>
+
+                                10 Complete Units
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="feature-row">
+
+                            <i class="bi bi-award"></i>
+
+                            <span>
+
+                                Certificate
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="feature-row">
+
+                            <i class="bi bi-laptop"></i>
+
+                            <span>
+
+                                Practical Learning
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="feature-row">
+
+                            <i class="bi bi-code-square"></i>
+
+                            <span>
+
+                                Real Projects
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="feature-row">
+
+                            <i class="bi bi-question-circle"></i>
+
+                            <span>
+
+                                Interview Preparation
+
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- PROGRESS -->
+
+                    <div class="sidebar-box">
+
+
+                        <h3>
+
+                            Your Progress
+
+                        </h3>
+
+
+                        <div class="progress-wrapper">
+
+
+                            <div class="progress-label">
+
+                                <span>
+
+                                    Course Progress
+
+                                </span>
+
+
+                                <span>
+
+                                    0%
+
+                                </span>
+
+                            </div>
+
+
+                            <div class="progress">
+
+                                <div
+                                    class="progress-bar"
+                                    style="width: 0%;">
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================================
+         PREMIUM MODAL
+    ======================================== -->
+
+    <div
+        class="premium-modal"
+        id="premiumModal">
+
+
+        <div class="premium-modal-content">
+
+
+            <!-- CLOSE -->
+
+            <button
+                class="close-modal"
+                id="closePremiumModal">
+
+                <i class="bi bi-x-lg"></i>
+
+            </button>
+
+
+            <!-- ICON -->
+
+            <div class="premium-modal-icon">
+
+                <i class="bi bi-lock-fill"></i>
+
+            </div>
+
+
+            <h2>
+
+                Premium Unit
+
+            </h2>
+
+
+            <p>
+
+                This unit is available in the
+                Premium version of LearnStack.
+
+                Upgrade to unlock all course
+                content and continue learning.
+
+            </p>
+
+
+            <a
+                href="login.html"
+                class="upgrade-btn">
+
+                Upgrade Now
+
+                <i class="bi bi-arrow-right"></i>
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ========================================
+         FOOTER
+    ======================================== -->
+
+    <footer class="course-details-footer">
+
+        <div class="container">
+
+
+            <div class="row g-4">
+
+
+                <div class="col-lg-5">
+
+
+                    <h3>
+
+                        Mis<span>Alpha</span>
+
+                    </h3>
+
+
+                    <p>
+
+                        Learn. Build. Get Hired.
+
+                    </p>
+
+
+                    <p>
+
+                        Learn in-demand skills,
+                        build projects and become
+                        job ready.
+
+                    </p>
+
+
+                </div>
+
+
+                <div class="col-lg-2 col-md-4">
+
+
+                    <h5>
+
+                        Platform
+
+                    </h5>
+
+
+                    <p>
+
+                        <a
+                            href="index.html"
+                            style="color: inherit; text-decoration: none;">
+
+                            Home
+
+                        </a>
+
+                    </p>
+
+
+                    <p>
+
+                        <a
+                            href="course.html"
+                            style="color: inherit; text-decoration: none;">
+
+                            Courses
+
+                        </a>
+
+                    </p>
+
+
+                </div>
+
+
+                <div class="col-lg-2 col-md-4">
+
+
+                    <h5>
+
+                        Learn
+
+                    </h5>
+
+
+                    <p>
+
+                        Practice
+
+                    </p>
+
+
+                    <p>
+
+                        Interview
+
+                    </p>
+
+
+                </div>
+
+
+                <div class="col-lg-3">
+
+
+                    <h5>
+
+                        MisAlpha
+
+                    </h5>
+
+
+                    <p>
+
+                        Build your skills.
+                        Build your future.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+            <div
+                class="text-center mt-5 pt-4"
+                style="
+                    border-top:
+                    1px solid
+                    rgba(255,255,255,0.05);
+                ">
+
+                <p>
+
+                    © 2026 ManuSharma.
+                    All Rights Reserved.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ========================================
+         BOOTSTRAP JS
+    ======================================== -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- ========================================
+         MAIN JS
+    ======================================== -->
+
+    <script src="js/script.js"></script>
+
+
+    <!-- ========================================
+         COURSE DETAILS JS
+    ======================================== -->
+
+    <script src="js/course-details.js"></script>
+
+
+</body>
+
+</html>

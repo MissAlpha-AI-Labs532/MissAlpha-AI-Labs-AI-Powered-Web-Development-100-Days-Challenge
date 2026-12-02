@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Courses</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Courses CSS -->
+    <link rel="stylesheet" href="css/course.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                Mis<span>Alpha</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="course.html">
+                            Courses
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="roadmap.html">
+                            Roadmaps
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="practice.html">
+                            Practice
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="interview.html">
+                            Interview
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="notes.html">
+                            Notes
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a href="login.html" class="login-btn">
+                            Login
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a href="login.html" class="get-started-btn">
+                            Get Started
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= COURSES HERO ================= -->
+
+    <section class="courses-hero">
+
+        <div class="container">
+
+            <div class="text-center">
+
+                <span class="hero-badge">
+                    <i class="bi bi-mortarboard-fill"></i>
+                    Learn New Skills
+                </span>
+
+                <h1>
+                    Explore Our
+                    <span>Courses</span>
+                </h1>
+
+                <p>
+                    Learn in-demand skills, build real projects
+                    and become job ready.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SEARCH + FILTER ================= -->
+
+    <section class="courses-section">
+
+        <div class="container">
+
+            <!-- Search -->
+
+            <div class="course-search-wrapper">
+
+                <div class="search-box">
+
+                    <i class="bi bi-search"></i>
+
+                    <input
+                        type="text"
+                        id="courseSearch"
+                        placeholder="Search courses...">
+
+                </div>
+
+            </div>
+
+
+            <!-- Filters -->
+
+            <div class="course-filters">
+
+                <button
+                    class="filter-btn active"
+                    data-filter="all">
+
+                    All
+
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="web">
+
+                    Web Development
+
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="ai">
+
+                    AI
+
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="cyber">
+
+                    Cybersecurity
+
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="programming">
+
+                    Programming
+
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="data">
+
+                    Data & Analytics
+
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="cloud">
+
+                    Cloud & DevOps
+
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="career">
+
+                    Career
+
+                </button>
+
+            </div>
+
+
+            <!-- ================= COURSE GRID ================= -->
+
+            <div
+                class="row g-4"
+                id="courseContainer">
+
+
+                <!-- HTML FUNDAMENTALS -->
+
+                <div
+                    class="col-lg-4 col-md-6 course-item"
+                    data-category="web"
+                    data-name="HTML Fundamentals">
+
+                    <div class="course-card">
+
+                        <div class="course-icon html-icon">
+                            <i class="bi bi-filetype-html"></i>
+                        </div>
+
+                        <span class="course-category">
+                            Web Development
+                        </span>
+
+                        <h3>
+                            HTML Fundamentals
+                        </h3>
+
+                        <p>
+                            Learn the foundation of web development
+                            and create structured web pages.
+                        </p>
+
+                        <div class="course-info">
+
+                            <span>
+                                <i class="bi bi-play-circle"></i>
+                                10 Units
+                            </span>
+
+                            <span>
+                                <i class="bi bi-clock"></i>
+                                6 Hours
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="course-details.html?course=html"
+                            class="course-btn">
+
+                            View Course
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CSS MASTERY -->
+
+                <div
+                    class="col-lg-4 col-md-6 course-item"
+                    data-category="web"
+                    data-name="CSS Mastery">
+
+                    <div class="course-card">
+
+                        <div class="course-icon css-icon">
+                            <i class="bi bi-filetype-css"></i>
+                        </div>
+
+                        <span class="course-category">
+                            Web Development
+                        </span>
+
+                        <h3>
+                            CSS Mastery
+                        </h3>
+
+                        <p>
+                            Master CSS and create beautiful,
+                            responsive and modern websites.
+                        </p>
+
+                        <div class="course-info">
+
+                            <span>
+                                <i class="bi bi-play-circle"></i>
+                                10 Units
+                            </span>
+
+                            <span>
+                                <i class="bi bi-clock"></i>
+                                8 Hours
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="course-details.html?course=css"
+                            class="course-btn">
+
+                            View Course
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- JAVASCRIPT -->
+
+                <div
+                    class="col-lg-4 col-md-6 course-item"
+                    data-category="web"
+                    data-name="JavaScript Complete Course">
+
+                    <div class="course-card">
+
+                        <div class="course-icon js-icon">
+                            <i class="bi bi-filetype-js"></i>
+                        </div>
+
+                        <span class="course-category">
+                            Web Development
+                        </span>
+
+                        <h3>
+                            JavaScript Complete Course
+                        </h3>
+
+                        <p>
+                            Learn JavaScript from basics to advanced
+                            concepts with practical examples.
+                        </p>
+
+                        <div class="course-info">
+
+                            <span>
+                                <i class="bi bi-play-circle"></i>
+                                10 Units
+                            </span>
+
+                            <span>
+                                <i class="bi bi-clock"></i>
+                                12 Hours
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="course-details.html?course=javascript"
+                            class="course-btn">
+
+                            View Course
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PYTHON -->
+
+                <div
+                    class="col-lg-4 col-md-6 course-item"
+                    data-category="programming"
+                    data-name="Python Programming">
+
+                    <div class="course-card">
+
+                        <div class="course-icon python-icon">
+                            <i class="bi bi-code-square"></i>
+                        </div>
+
+                        <span class="course-category">
+                            Programming
+                        </span>
+
+                        <h3>
+                            Python Programming
+                        </h3>
+
+                        <p>
+                            Learn Python programming from beginner
+                            level to advanced concepts.
+                        </p>
+
+                        <div class="course-info">
+
+                            <span>
+                                <i class="bi bi-play-circle"></i>
+                                10 Units
+                            </span>
+
+                            <span>
+                                <i class="bi bi-clock"></i>
+                                10 Hours
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="course-details.html?course=python"
+                            class="course-btn">
+
+                            View Course
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AI -->
+
+                <div
+                    class="col-lg-4 col-md-6 course-item"
+                    data-category="ai"
+                    data-name="Artificial Intelligence">
+
+                    <div class="course-card">
+
+                        <div class="course-icon ai-icon">
+                            <i class="bi bi-robot"></i>
+                        </div>
+
+                        <span class="course-category">
+                            Artificial Intelligence
+                        </span>
+
+                        <h3>
+                            Artificial Intelligence
+                        </h3>
+
+                        <p>
+                            Understand AI concepts and learn how
+                            intelligent systems work.
+                        </p>
+
+                        <div class="course-info">
+
+                            <span>
+                                <i class="bi bi-play-circle"></i>
+                                10 Units
+                            </span>
+
+                            <span>
+                                <i class="bi bi-clock"></i>
+                                12 Hours
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="course-details.html?course=ai"
+                            class="course-btn">
+
+                            View Course
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CYBERSECURITY -->
+
+                <div
+                    class="col-lg-4 col-md-6 course-item"
+                    data-category="cyber"
+                    data-name="Cybersecurity Fundamentals">
+
+                    <div class="course-card">
+
+                        <div class="course-icon cyber-icon">
+                            <i class="bi bi-shield-lock"></i>
+                        </div>
+
+                        <span class="course-category">
+                            Cybersecurity
+                        </span>
+
+                        <h3>
+                            Cybersecurity Fundamentals
+                        </h3>
+
+                        <p>
+                            Learn cybersecurity fundamentals,
+                            threats and basic security practices.
+                        </p>
+
+                        <div class="course-info">
+
+                            <span>
+                                <i class="bi bi-play-circle"></i>
+                                10 Units
+                            </span>
+
+                            <span>
+                                <i class="bi bi-clock"></i>
+                                9 Hours
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="course-details.html?course=cybersecurity"
+                            class="course-btn">
+
+                            View Course
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DATA ANALYTICS -->
+
+                <div
+                    class="col-lg-4 col-md-6 course-item"
+                    data-category="data"
+                    data-name="Data Analytics">
+
+                    <div class="course-card">
+
+                        <div class="course-icon data-icon">
+                            <i class="bi bi-bar-chart-line"></i>
+                        </div>
+
+                        <span class="course-category">
+                            Data & Analytics
+                        </span>
+
+                        <h3>
+                            Data Analytics
+                        </h3>
+
+                        <p>
+                            Learn how to understand, analyze and
+                            visualize data effectively.
+                        </p>
+
+                        <div class="course-info">
+
+                            <span>
+                                <i class="bi bi-play-circle"></i>
+                                10 Units
+                            </span>
+
+                            <span>
+                                <i class="bi bi-clock"></i>
+                                10 Hours
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="course-details.html?course=data"
+                            class="course-btn">
+
+                            View Course
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CLOUD & DEVOPS -->
+
+                <div
+                    class="col-lg-4 col-md-6 course-item"
+                    data-category="cloud"
+                    data-name="Cloud and DevOps">
+
+                    <div class="course-card">
+
+                        <div class="course-icon cloud-icon">
+                            <i class="bi bi-cloud"></i>
+                        </div>
+
+                        <span class="course-category">
+                            Cloud & DevOps
+                        </span>
+
+                        <h3>
+                            Cloud & DevOps
+                        </h3>
+
+                        <p>
+                            Learn cloud computing, DevOps concepts
+                            and modern deployment practices.
+                        </p>
+
+                        <div class="course-info">
+
+                            <span>
+                                <i class="bi bi-play-circle"></i>
+                                10 Units
+                            </span>
+
+                            <span>
+                                <i class="bi bi-clock"></i>
+                                11 Hours
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="course-details.html?course=cloud"
+                            class="course-btn">
+
+                            View Course
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CAREER -->
+
+                <div
+                    class="col-lg-4 col-md-6 course-item"
+                    data-category="career"
+                    data-name="Career and Placement">
+
+                    <div class="course-card">
+
+                        <div class="course-icon career-icon">
+                            <i class="bi bi-briefcase"></i>
+                        </div>
+
+                        <span class="course-category">
+                            Career & Placement
+                        </span>
+
+                        <h3>
+                            Career & Placement
+                        </h3>
+
+                        <p>
+                            Prepare for interviews, build your resume
+                            and become job ready.
+                        </p>
+
+                        <div class="course-info">
+
+                            <span>
+                                <i class="bi bi-play-circle"></i>
+                                10 Units
+                            </span>
+
+                            <span>
+                                <i class="bi bi-clock"></i>
+                                7 Hours
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="course-details.html?course=career"
+                            class="course-btn">
+
+                            View Course
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= NO RESULT ================= -->
+
+            <div
+                id="noResult"
+                class="no-result"
+                style="display: none;">
+
+                <i class="bi bi-search"></i>
+
+                <h3>
+                    No Courses Found
+                </h3>
+
+                <p>
+                    Try searching with a different keyword
+                    or select another category.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="courses-cta">
+
+        <div class="container">
+
+            <div class="cta-box">
+
+                <h2>
+                    Ready to Start Learning?
+                </h2>
+
+                <p>
+                    Choose a course and start building
+                    your skills today.
+                </p>
+
+                <a href="course.html" class="get-started-btn">
+                    Explore Courses
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+
+                    <h3 class="footer-logo">
+                        Mis<span>Alpha</span>
+                    </h3>
+
+                    <p>
+                        Learn. Build. Get Hired.
+                    </p>
+
+                    <p>
+                        A modern learning platform designed
+                        to help students become job ready.
+                    </p>
+
+                </div>
+
+
+                <div class="col-lg-2 col-md-4">
+
+                    <h5>
+                        Platform
+                    </h5>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="course.html">
+                                Courses
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="roadmap.html">
+                                Roadmaps
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-2 col-md-4">
+
+                    <h5>
+                        Learn
+                    </h5>
+
+                    <ul>
+
+                        <li>
+                            <a href="practice.html">
+                                Practice
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="interview.html">
+                                Interview
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="notes.html">
+                                Notes
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-4">
+
+                    <h5>
+                        Follow Us
+                    </h5>
+
+                    <div class="footer-social">
+
+                        <a href="#">
+                            <i class="bi bi-github"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 ManuSharma. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+<!-- ===============================
+     FLOATING WHATSAPP + CALL
+================================ -->
+
+<div class="global-floating-actions">
+
+    <!-- WhatsApp -->
+    <a
+        href="https://wa.me/916397420287"
+        class="global-float-btn global-whatsapp"
+        target="_blank"
+        aria-label="WhatsApp">
+
+        <i class="bi bi-whatsapp"></i>
+
+        <span>WhatsApp</span>
+
+    </a>
+
+
+    <!-- Call -->
+    <a
+        href="tel:+916397420287"
+        class="global-float-btn global-call"
+        aria-label="Call">
+
+        <i class="bi bi-telephone-fill"></i>
+
+        <span>Call</span>
+
+    </a>
+
+
+    <!-- Top -->
+    <button
+        id="globalTopBtn"
+        class="global-float-btn global-top"
+        aria-label="Go to top">
+
+        <i class="bi bi-arrow-up"></i>
+
+        <span>Top</span>
+
+    </button>
+
+</div>
+
+
+
+    <!-- Bootstrap JS -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- Main JS -->
+
+    <script src="js/script.js"></script>
+
+
+    <!-- Courses JS -->
+
+    <script src="js/course.js"></script>
+
+</body>
+
+</html>

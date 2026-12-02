@@ -1,0 +1,972 @@
+
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: #ffffff;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: rgba(7, 17, 31, 0.92);
+    backdrop-filter: blur(15px);
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: 700;
+    color: #ffffff !important;
+}
+
+.navbar-brand span {
+    color: #6c8cff;
+}
+
+.logo-icon {
+    color: #6c8cff !important;
+    margin-right: 5px;
+}
+
+.nav-link {
+    color: #b9c2d0 !important;
+    margin: 0 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffffff !important;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.login-btn {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.get-started-btn {
+    text-decoration: none;
+    color: #ffffff;
+    background: #596df6;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.get-started-btn:hover {
+    transform: translateY(-2px);
+    background: #6d7eff;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero-section {
+    min-height: 100vh;
+    padding: 170px 0 100px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(83, 99, 255, 0.20),
+            transparent 35%
+        ),
+        #07111f;
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 9px 15px;
+    border: 1px solid rgba(108,140,255,0.35);
+    border-radius: 30px;
+    color: #9eafff;
+    background: rgba(108,140,255,0.08);
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.hero-section h1 {
+    font-size: clamp(48px, 6vw, 75px);
+    font-weight: 800;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero-section h1 span {
+    color: #6c8cff;
+}
+
+.hero-description {
+    max-width: 650px;
+    color: #9da9ba;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.primary-btn,
+.secondary-btn {
+    text-decoration: none;
+    padding: 14px 23px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    color: #ffffff;
+    background: #596df6;
+}
+
+.primary-btn:hover {
+    background: #7182ff;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    color: #ffffff;
+    border: 1px solid #34445d;
+}
+
+.secondary-btn:hover {
+    background: #17243a;
+    color: #ffffff;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 45px;
+    margin-top: 50px;
+}
+
+.hero-stats h4 {
+    margin-bottom: 5px;
+    font-size: 25px;
+}
+.jobready{
+    transition: 0.8s;
+}
+.jobready:hover{
+   transform: scale(1.1);
+   transition: 0.8s;
+   border-bottom: 2px solid #7182ff; 
+   border-radius: 20px;
+}
+.hero-stats p {
+    color: #7f8da1;
+    font-size: 13px;
+}
+
+
+
+/* =========================
+   LEARNING CARD
+========================= */
+
+.learning-card {
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(17, 31, 51, 0.85);
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 25px 70px rgba(0,0,0,0.3);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-top small {
+    color: #718096;
+}
+
+.card-top h5 {
+    margin-top: 8px;
+}
+
+.card-top > i {
+    font-size: 30px;
+    color: #718cff;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 8px;
+    color: #aeb8c8;
+}
+
+.progress {
+    height: 7px;
+    background: #243249;
+}
+
+.progress-bar {
+    background: #6578ff;
+}
+
+.lesson {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    padding: 15px;
+    background: #101f34;
+    border-radius: 12px;
+}
+
+.lesson-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #596df6;
+}
+
+.lesson small {
+    display: block;
+    color: #748298;
+}
+
+.lesson strong {
+    font-size: 14px;
+}
+
+.lesson > i {
+    margin-left: auto;
+    color: #8290a4;
+}
+
+.mini-stats {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: #8896aa;
+    font-size: 12px;
+}
+
+.mini-stats i {
+    color: #6d7eff;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.categories-section,
+.why-section {
+    padding: 100px 0;
+}
+
+.categories-section {
+    background: #091625;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-heading span {
+    color: #7082ff;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    margin-top: 12px;
+    font-size: 40px;
+}
+
+.section-heading p {
+    margin-top: 15px;
+    color: #8795a8;
+}
+
+
+/* =========================
+   CATEGORY CARD
+========================= */
+
+.category-card {
+    height: 100%;
+    padding: 28px;
+    border-radius: 18px;
+    background: #101e31;
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(108,140,255,0.5);
+}
+
+.category-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: rgba(108,140,255,0.12);
+    color: #7183ff;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.category-card h4 {
+    font-size: 20px;
+}
+
+.category-card p {
+    color: #8391a5;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.category-card a {
+    text-decoration: none;
+    color: #8192ff;
+    font-size: 14px;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.feature-card {
+    padding: 30px;
+    background: #101e31;
+    border-radius: 18px;
+    height: 100%;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+.feature-card > i {
+    font-size: 30px;
+    color: #7183ff;
+}
+
+.feature-card h4 {
+    margin-top: 20px;
+}
+
+.feature-card p {
+    color: #8290a4;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 50px 0 20px;
+    background: #050d17;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-content h3 {
+    font-size: 24px;
+}
+
+.footer-content h3 span {
+    color: #6c8cff;
+}
+
+.footer-content p {
+    color: #78869a;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #aab4c2;
+    font-size: 20px;
+}
+
+.social-icons a:hover {
+    color: #7183ff;
+}
+
+footer hr {
+    border-color: rgba(255,255,255,0.08);
+}
+
+.copyright {
+    text-align: center;
+    color: #5e6b7d;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+
+    .nav-buttons {
+        margin-top: 15px;
+    }
+
+    .hero-section {
+        padding-top: 140px;
+    }
+
+    .learning-card {
+        margin-top: 50px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .hero-section h1 {
+        font-size: 45px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-stats h4 {
+        font-size: 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .mini-stats {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+}
+
+
+/* =====================================================
+   GLOBAL FLOATING ACTION BUTTONS
+   Works on ALL LearnStack Pages
+   ===================================================== */
+
+.global-floating-actions {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 99999;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.global-float-btn {
+    width: 54px;
+    height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    color: #ffffff;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    position: relative;
+
+    transition: all 0.35s ease;
+
+    animation: globalFloatGlow 2.5s infinite;
+}
+
+.global-float-btn i {
+    font-size: 21px;
+    z-index: 2;
+}
+
+/* WhatsApp */
+
+.global-whatsapp {
+    background: linear-gradient(
+        135deg,
+        #19c982,
+        #08a765
+    );
+
+    box-shadow:
+        0 0 15px rgba(25, 201, 130, 0.45),
+        0 0 35px rgba(25, 201, 130, 0.18);
+}
+
+.global-whatsapp:hover {
+    color: #ffffff;
+    transform: scale(1.12) translateY(-4px);
+
+    box-shadow:
+        0 0 18px rgba(25, 201, 130, 0.85),
+        0 0 40px rgba(25, 201, 130, 0.5),
+        0 0 65px rgba(25, 201, 130, 0.25);
+}
+
+/* Call */
+
+.global-call {
+    background: linear-gradient(
+        135deg,
+        #1597df,
+        #625cff
+    );
+
+    box-shadow:
+        0 0 15px rgba(40, 145, 255, 0.45),
+        0 0 35px rgba(70, 80, 255, 0.18);
+}
+
+.global-call:hover {
+    color: #ffffff;
+    transform: scale(1.12) translateY(-4px);
+
+    box-shadow:
+        0 0 18px rgba(40, 145, 255, 0.85),
+        0 0 40px rgba(70, 100, 255, 0.5),
+        0 0 65px rgba(70, 100, 255, 0.25);
+}
+
+/* Top */
+
+.global-top {
+    background: linear-gradient(
+        135deg,
+        #8b5cf6,
+        #595cff
+    );
+
+    border: none;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(15px);
+
+    box-shadow:
+        0 0 15px rgba(130, 90, 255, 0.45);
+}
+
+.global-top.show {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(0);
+}
+
+.global-top:hover {
+    color: #ffffff;
+
+    transform: scale(1.12) translateY(-4px);
+
+    box-shadow:
+        0 0 18px rgba(130, 90, 255, 0.85),
+        0 0 40px rgba(100, 80, 255, 0.5),
+        0 0 65px rgba(100, 80, 255, 0.25);
+}
+
+/* Tooltip */
+
+.global-float-btn span {
+    position: absolute;
+
+    right: 66px;
+    top: 50%;
+
+    transform:
+        translateY(-50%)
+        translateX(8px);
+
+    padding: 7px 12px;
+
+    border-radius: 8px;
+
+    background: rgba(5, 11, 22, 0.96);
+
+    border: 1px solid rgba(120, 170, 220, 0.15);
+
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 0.25s ease;
+}
+
+.global-float-btn:hover span {
+    opacity: 1;
+    visibility: visible;
+
+    transform:
+        translateY(-50%)
+        translateX(0);
+}
+
+/* Glow Animation */
+
+@keyframes globalFloatGlow {
+
+    0% {
+        filter: brightness(1);
+    }
+
+    50% {
+        filter: brightness(1.15);
+    }
+
+    100% {
+        filter: brightness(1);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    .global-floating-actions {
+        right: 14px;
+        bottom: 16px;
+        gap: 9px;
+    }
+
+    .global-float-btn {
+        width: 48px;
+        height: 48px;
+    }
+
+    .global-float-btn i {
+        font-size: 19px;
+    }
+
+    .global-float-btn span {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .global-floating-actions {
+        right: 10px;
+        bottom: 12px;
+        gap: 7px;
+    }
+
+    .global-float-btn {
+        width: 44px;
+        height: 44px;
+    }
+
+    .global-float-btn i {
+        font-size: 17px;
+    }
+}
+
+/* ================================
+   GLOBAL FLOATING BUTTONS
+================================ */
+
+.global-floating-actions {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    z-index: 9999;
+}
+
+/* Common Button */
+.global-float-btn {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    font-size: 23px;
+    cursor: pointer;
+
+    animation: floatingButton 3s ease-in-out infinite;
+
+    transition: all 0.35s ease;
+}
+
+/* Floating Animation */
+@keyframes floatingButton {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* WhatsApp */
+.global-whatsapp {
+    background: #25d366;
+    box-shadow:
+        0 0 10px rgba(37, 211, 102, 0.7),
+        0 0 25px rgba(37, 211, 102, 0.5),
+        0 0 45px rgba(37, 211, 102, 0.3);
+
+    animation:
+        floatingButton 3s ease-in-out infinite,
+        whatsappPulse 2s infinite;
+}
+
+/* WhatsApp Pulse */
+@keyframes whatsappPulse {
+    0% {
+        box-shadow:
+            0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+
+    70% {
+        box-shadow:
+            0 0 0 18px rgba(37, 211, 102, 0);
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Call */
+.global-call {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+
+    box-shadow:
+        0 0 10px rgba(0, 242, 254, 0.8),
+        0 0 25px rgba(79, 172, 254, 0.6),
+        0 0 45px rgba(0, 242, 254, 0.3);
+
+    animation:
+        floatingButton 3s ease-in-out infinite 0.5s,
+        callGlow 2s infinite;
+}
+
+/* Call Glow */
+@keyframes callGlow {
+    0% {
+        box-shadow:
+            0 0 8px rgba(0, 242, 254, 0.6);
+    }
+
+    50% {
+        box-shadow:
+            0 0 30px rgba(0, 242, 254, 0.9),
+            0 0 55px rgba(79, 172, 254, 0.5);
+    }
+
+    100% {
+        box-shadow:
+            0 0 8px rgba(0, 242, 254, 0.6);
+    }
+}
+
+/* Icon Animation */
+.global-whatsapp i,
+.global-call i {
+    animation: iconBounce 1.5s ease-in-out infinite;
+}
+
+@keyframes iconBounce {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+/* Hover */
+.global-float-btn:hover {
+    transform: scale(1.15) translateY(-5px);
+    color: #fff;
+}
+
+/* Tooltip */
+.global-float-btn span {
+    position: absolute;
+    right: 70px;
+    background: #0b1424;
+    color: #fff;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(10px);
+
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.global-float-btn:hover span {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+/* Top Button */
+.global-top {
+    background: linear-gradient(135deg, #7c3aed, #2563eb);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+
+    box-shadow:
+        0 0 15px rgba(124, 58, 237, 0.6),
+        0 0 30px rgba(37, 99, 235, 0.4);
+}
+
+.global-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Top Hover */
+.global-top:hover {
+    box-shadow:
+        0 0 20px rgba(124, 58, 237, 0.9),
+        0 0 45px rgba(37, 99, 235, 0.7);
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 767px) {
+
+    .global-floating-actions {
+        right: 15px;
+        bottom: 18px;
+        gap: 10px;
+    }
+
+    .global-float-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+
+    .global-float-btn span {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .global-floating-actions {
+        right: 12px;
+        bottom: 15px;
+    }
+
+    .global-float-btn {
+        width: 46px;
+        height: 46px;
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Roadmap</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Roadmap CSS -->
+    <link rel="stylesheet" href="css/roadmap.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+    <div class="container-fluid px-4">
+
+        <a class="navbar-brand" href="index.html">
+            <i class="bi bi-mortarboard-fill"></i>
+            Mis<span>Alpha</span>
+        </a>
+
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+        >
+            <i class="bi bi-list"></i>
+        </button>
+
+
+        <div
+            class="collapse navbar-collapse"
+            id="navbarNav"
+        >
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="index.html"
+                    >
+                        Home
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="course.html"
+                    >
+                        Courses
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link active"
+                        href="roadmap.html"
+                    >
+                        Roadmaps
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="practice.html"
+                    >
+                        Practice
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="interview.html"
+                    >
+                        Interview
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="notes.html"
+                    >
+                        Notes
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <div class="nav-buttons">
+
+                <!-- <a
+                    href="login.html"
+                    class="login-btn"
+                >
+                    Login
+                </a> -->
+
+
+                <a
+                    href="Login.html"
+                    class="get-started-btn"
+                >
+                    Dashboard
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="roadmap-hero">
+
+    <div class="roadmap-hero-content">
+
+        <span class="roadmap-badge">
+
+            <i class="bi bi-signpost-split-fill"></i>
+
+            CAREER ROADMAPS
+
+        </span>
+
+
+        <h1>
+
+            Choose Your
+            <span>Career Path</span>
+
+        </h1>
+
+
+        <p>
+
+            Follow a structured learning path,
+            build real projects and become job ready.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ROADMAP SECTION ================= -->
+
+<section class="roadmap-section">
+
+    <div class="container">
+
+
+        <!-- Section Heading -->
+
+        <div class="section-heading">
+
+            <span>
+                <i class="bi bi-compass"></i>
+                EXPLORE PATHS
+            </span>
+
+
+            <h2>
+                Where Do You Want To Go?
+            </h2>
+
+
+            <p>
+                Select a career roadmap and follow the
+                step-by-step journey from beginner to professional.
+            </p>
+
+        </div>
+
+
+        <!-- ================= ROADMAP CARDS ================= -->
+
+        <div class="row g-4">
+
+
+            <!-- FRONTEND -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div
+                    class="roadmap-card"
+                    data-roadmap="frontend"
+                >
+
+                    <div class="roadmap-icon frontend-icon">
+
+                        <i class="bi bi-window-stack"></i>
+
+                    </div>
+
+
+                    <span class="roadmap-level">
+                        BEGINNER → ADVANCED
+                    </span>
+
+
+                    <h3>
+                        Frontend Developer
+                    </h3>
+
+
+                    <p>
+                        Learn HTML, CSS, JavaScript,
+                        Bootstrap, Git and modern frontend skills.
+                    </p>
+
+
+                    <div class="roadmap-info">
+
+                        <span>
+                            <i class="bi bi-layers"></i>
+                            8 Steps
+                        </span>
+
+
+                        <span>
+                            <i class="bi bi-clock"></i>
+                            4-6 Months
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="roadmap-btn"
+                        onclick="openRoadmap('frontend')"
+                    >
+
+                        View Roadmap
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BACKEND -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div
+                    class="roadmap-card"
+                    data-roadmap="backend"
+                >
+
+                    <div class="roadmap-icon backend-icon">
+
+                        <i class="bi bi-server"></i>
+
+                    </div>
+
+
+                    <span class="roadmap-level">
+                        BEGINNER → ADVANCED
+                    </span>
+
+
+                    <h3>
+                        Backend Developer
+                    </h3>
+
+
+                    <p>
+                        Learn Node.js, APIs, databases,
+                        authentication and server-side development.
+                    </p>
+
+
+                    <div class="roadmap-info">
+
+                        <span>
+                            <i class="bi bi-layers"></i>
+                            8 Steps
+                        </span>
+
+
+                        <span>
+                            <i class="bi bi-clock"></i>
+                            5-7 Months
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="roadmap-btn"
+                        onclick="openRoadmap('backend')"
+                    >
+
+                        View Roadmap
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- FULL STACK -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div
+                    class="roadmap-card"
+                    data-roadmap="fullstack"
+                >
+
+                    <div class="roadmap-icon fullstack-icon">
+
+                        <i class="bi bi-stack"></i>
+
+                    </div>
+
+
+                    <span class="roadmap-level">
+                        BEGINNER → PROFESSIONAL
+                    </span>
+
+
+                    <h3>
+                        Full Stack Developer
+                    </h3>
+
+
+                    <p>
+                        Master frontend, backend, databases,
+                        APIs and deployment.
+                    </p>
+
+
+                    <div class="roadmap-info">
+
+                        <span>
+                            <i class="bi bi-layers"></i>
+                            10 Steps
+                        </span>
+
+
+                        <span>
+                            <i class="bi bi-clock"></i>
+                            8-12 Months
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="roadmap-btn"
+                        onclick="openRoadmap('fullstack')"
+                    >
+
+                        View Roadmap
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- AI -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div
+                    class="roadmap-card"
+                    data-roadmap="ai"
+                >
+
+                    <div class="roadmap-icon ai-icon">
+
+                        <i class="bi bi-robot"></i>
+
+                    </div>
+
+
+                    <span class="roadmap-level">
+                        BEGINNER → ADVANCED
+                    </span>
+
+
+                    <h3>
+                        AI Developer
+                    </h3>
+
+
+                    <p>
+                        Learn Python, machine learning,
+                        AI concepts and intelligent applications.
+                    </p>
+
+
+                    <div class="roadmap-info">
+
+                        <span>
+                            <i class="bi bi-layers"></i>
+                            8 Steps
+                        </span>
+
+
+                        <span>
+                            <i class="bi bi-clock"></i>
+                            6-9 Months
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="roadmap-btn"
+                        onclick="openRoadmap('ai')"
+                    >
+
+                        View Roadmap
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- DATA ANALYTICS -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div
+                    class="roadmap-card"
+                    data-roadmap="data"
+                >
+
+                    <div class="roadmap-icon data-icon">
+
+                        <i class="bi bi-bar-chart-line"></i>
+
+                    </div>
+
+
+                    <span class="roadmap-level">
+                        BEGINNER → ADVANCED
+                    </span>
+
+
+                    <h3>
+                        Data Analyst
+                    </h3>
+
+
+                    <p>
+                        Learn Excel, SQL, Python,
+                        data visualization and analytics.
+                    </p>
+
+
+                    <div class="roadmap-info">
+
+                        <span>
+                            <i class="bi bi-layers"></i>
+                            8 Steps
+                        </span>
+
+
+                        <span>
+                            <i class="bi bi-clock"></i>
+                            4-6 Months
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="roadmap-btn"
+                        onclick="openRoadmap('data')"
+                    >
+
+                        View Roadmap
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CYBERSECURITY -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div
+                    class="roadmap-card"
+                    data-roadmap="cyber"
+                >
+
+                    <div class="roadmap-icon cyber-icon">
+
+                        <i class="bi bi-shield-lock"></i>
+
+                    </div>
+
+
+                    <span class="roadmap-level">
+                        BEGINNER → ADVANCED
+                    </span>
+
+
+                    <h3>
+                        Cybersecurity
+                    </h3>
+
+
+                    <p>
+                        Learn networking, security fundamentals,
+                        ethical hacking and cyber defense.
+                    </p>
+
+
+                    <div class="roadmap-info">
+
+                        <span>
+                            <i class="bi bi-layers"></i>
+                            8 Steps
+                        </span>
+
+
+                        <span>
+                            <i class="bi bi-clock"></i>
+                            6-9 Months
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="roadmap-btn"
+                        onclick="openRoadmap('cyber')"
+                    >
+
+                        View Roadmap
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CLOUD -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div
+                    class="roadmap-card"
+                    data-roadmap="cloud"
+                >
+
+                    <div class="roadmap-icon cloud-icon">
+
+                        <i class="bi bi-cloud-check"></i>
+
+                    </div>
+
+
+                    <span class="roadmap-level">
+                        BEGINNER → ADVANCED
+                    </span>
+
+
+                    <h3>
+                        Cloud & DevOps
+                    </h3>
+
+
+                    <p>
+                        Learn Linux, Git, Docker, cloud,
+                        CI/CD and deployment practices.
+                    </p>
+
+
+                    <div class="roadmap-info">
+
+                        <span>
+                            <i class="bi bi-layers"></i>
+                            8 Steps
+                        </span>
+
+
+                        <span>
+                            <i class="bi bi-clock"></i>
+                            5-8 Months
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="roadmap-btn"
+                        onclick="openRoadmap('cloud')"
+                    >
+
+                        View Roadmap
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROGRAMMING -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div
+                    class="roadmap-card"
+                    data-roadmap="programming"
+                >
+
+                    <div class="roadmap-icon programming-icon">
+
+                        <i class="bi bi-code-slash"></i>
+
+                    </div>
+
+
+                    <span class="roadmap-level">
+                        BEGINNER → ADVANCED
+                    </span>
+
+
+                    <h3>
+                        Programming Developer
+                    </h3>
+
+
+                    <p>
+                        Build strong programming fundamentals
+                        using C, Java, Python and problem solving.
+                    </p>
+
+
+                    <div class="roadmap-info">
+
+                        <span>
+                            <i class="bi bi-layers"></i>
+                            8 Steps
+                        </span>
+
+
+                        <span>
+                            <i class="bi bi-clock"></i>
+                            5-8 Months
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="roadmap-btn"
+                        onclick="openRoadmap('programming')"
+                    >
+
+                        View Roadmap
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CAREER -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div
+                    class="roadmap-card"
+                    data-roadmap="career"
+                >
+
+                    <div class="roadmap-icon career-icon">
+
+                        <i class="bi bi-briefcase"></i>
+
+                    </div>
+
+
+                    <span class="roadmap-level">
+                        JOB READY
+                    </span>
+
+
+                    <h3>
+                        Career & Placement
+                    </h3>
+
+
+                    <p>
+                        Prepare your resume, portfolio,
+                        interviews, aptitude and job applications.
+                    </p>
+
+
+                    <div class="roadmap-info">
+
+                        <span>
+                            <i class="bi bi-layers"></i>
+                            7 Steps
+                        </span>
+
+
+                        <span>
+                            <i class="bi bi-clock"></i>
+                            2-3 Months
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="roadmap-btn"
+                        onclick="openRoadmap('career')"
+                    >
+
+                        View Roadmap
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ROADMAP MODAL ================= -->
+
+<div
+    class="roadmap-modal"
+    id="roadmapModal"
+>
+
+    <div class="roadmap-modal-box">
+
+
+        <button
+            class="modal-close"
+            onclick="closeRoadmap()"
+        >
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+
+        <div class="modal-icon" id="modalIcon">
+
+            <i class="bi bi-map"></i>
+
+        </div>
+
+
+        <span
+            class="modal-category"
+            id="modalCategory"
+        >
+            CAREER ROADMAP
+        </span>
+
+
+        <h2 id="modalTitle">
+            Frontend Developer
+        </h2>
+
+
+        <p id="modalDescription">
+            Follow the complete step-by-step roadmap.
+        </p>
+
+
+        <!-- Steps -->
+
+        <div
+            class="roadmap-steps"
+            id="roadmapSteps"
+        >
+        </div>
+
+
+        <a
+            href="course.html"
+            class="start-roadmap-btn"
+        >
+
+            Start Learning
+
+            <i class="bi bi-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="roadmap-footer">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-6">
+
+                <h4>
+                    <i class="bi bi-mortarboard-fill"></i>
+                    Mis<span>Alpha</span>
+                </h4>
+
+                <p>
+                    Learn. Build. Get Hired.
+                </p>
+
+            </div>
+
+
+            <div class="col-md-6 text-md-end">
+
+                <p>
+                    © 2026 ManuSharma. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ===============================
+     FLOATING WHATSAPP + CALL
+================================ -->
+
+<div class="global-floating-actions">
+
+    <!-- WhatsApp -->
+    <a
+        href="https://wa.me/91XXXXXXXXXX"
+        class="global-float-btn global-whatsapp"
+        target="_blank"
+        aria-label="WhatsApp">
+
+        <i class="bi bi-whatsapp"></i>
+
+        <span>WhatsApp</span>
+
+    </a>
+
+
+    <!-- Call -->
+    <a
+        href="tel:+91XXXXXXXXXX"
+        class="global-float-btn global-call"
+        aria-label="Call">
+
+        <i class="bi bi-telephone-fill"></i>
+
+        <span>Call</span>
+
+    </a>
+
+
+    <!-- Top -->
+    <button
+        id="globalTopBtn"
+        class="global-float-btn global-top"
+        aria-label="Go to top">
+
+        <i class="bi bi-arrow-up"></i>
+
+        <span>Top</span>
+
+    </button>
+
+</div>
+
+<!-- Bootstrap JS -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<!-- Main JS -->
+
+<script src="js/script.js"></script>
+
+
+<!-- Roadmap JS -->
+
+<script src="js/roadmap.js"></script>
+
+</body>
+</html>
