@@ -1,0 +1,72 @@
+
+/* GLOBAL RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* SMOOTH SCROLL */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* BODY */
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #f0f7ff,
+    #f8f5ff,
+    #ffffff
+  );
+
+  color: #253858;
+  min-height: 100vh;
+}
+
+/* BUTTON & LINK */
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* SELECTION */
+
+::selection {
+  background: #c7dfff;
+  color: #253858;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b6c9e8;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8daee0;
+}

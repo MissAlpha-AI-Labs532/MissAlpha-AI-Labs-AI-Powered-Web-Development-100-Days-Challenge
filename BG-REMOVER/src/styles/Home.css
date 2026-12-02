@@ -1,0 +1,513 @@
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero-section {
+  min-height: 620px;
+  padding: 90px 8%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 80% 20%, #ede7fa 0, transparent 35%),
+    linear-gradient(120deg, #f8f5ef, #e8f7f0);
+}
+
+.hero-content {
+  animation: slideLeft 0.9s ease;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 17px;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #398b69;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  box-shadow: 0 5px 20px #354b4510;
+}
+
+.hero-content h1 {
+  max-width: 650px;
+  margin-top: 28px;
+  color: #354b45;
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: #8d72c8;
+}
+
+.hero-description {
+  max-width: 540px;
+  margin-top: 24px;
+  color: #78847e;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 23px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.hero-primary-btn {
+  background: #398b69;
+  color: white;
+  box-shadow: 0 8px 20px #398b6925;
+}
+
+.hero-primary-btn:hover {
+  background: #286c50;
+  transform: translateY(-4px);
+}
+
+.hero-secondary-btn {
+  background: white;
+  color: #354b45;
+  border: 1px solid #e1e9e2;
+}
+
+.hero-secondary-btn:hover {
+  background: #ede7fa;
+  transform: translateY(-4px);
+}
+
+/* STATS */
+
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 38px;
+}
+
+.hero-stats div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #718078;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hero-stats svg {
+  color: #398b69;
+  font-size: 17px;
+}
+
+/* ==========================
+   HERO VISUAL
+========================== */
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  animation: slideRight 1s ease;
+}
+
+.image-demo-card {
+  width: 100%;
+  max-width: 390px;
+  padding: 15px;
+  background: white;
+  border-radius: 23px;
+  box-shadow: 0 25px 70px #354b4518;
+  transform: rotate(2deg);
+  transition: 0.4s ease;
+}
+
+.image-demo-card:hover {
+  transform: rotate(0deg) translateY(-8px);
+}
+
+.demo-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 5px 15px;
+}
+
+.demo-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #d9c8ef;
+}
+
+.demo-dot:first-child {
+  background: #f3b8b8;
+}
+
+.demo-dot:nth-child(2) {
+  background: #f4d99e;
+}
+
+.demo-header p {
+  margin-left: auto;
+  color: #718078;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.demo-image {
+  min-height: 270px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background-color: #f5f3fa;
+  background-image:
+    linear-gradient(45deg, #e7e3ef 25%, transparent 25%),
+    linear-gradient(-45deg, #e7e3ef 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e7e3ef 75%),
+    linear-gradient(-45deg, transparent 75%, #e7e3ef 75%);
+  background-size: 22px 22px;
+  background-position: 0 0, 0 11px, 11px -11px, -11px 0;
+}
+
+.demo-image-content {
+  width: 180px;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #dff3e9, #ede7fa);
+  color: #398b69;
+  box-shadow: 0 15px 35px #354b4520;
+}
+
+.demo-image-content svg {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.demo-image-content h3 {
+  font-size: 17px;
+  color: #354b45;
+}
+
+.demo-image-content p {
+  margin-top: 5px;
+  font-size: 11px;
+  color: #718078;
+}
+
+.demo-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 17px 5px 5px;
+  color: #398b69;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* FLOATING CARDS */
+
+.floating-card {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 14px 18px;
+  background: white;
+  border-radius: 13px;
+  box-shadow: 0 10px 35px #354b4518;
+  color: #398b69;
+  font-size: 13px;
+  font-weight: 700;
+  animation: float 3s ease-in-out infinite;
+}
+
+.card-one {
+  top: 35px;
+  left: -10px;
+}
+
+.card-two {
+  bottom: 40px;
+  right: -5px;
+  animation-delay: 1s;
+}
+
+/* ==========================
+   FEATURES SECTION
+========================== */
+
+.features-intro {
+  padding: 90px 8%;
+  background: #ffffff;
+}
+
+.features-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 50px;
+}
+
+.features-heading > span {
+  color: #398b69;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.features-heading h2 {
+  margin-top: 15px;
+  color: #354b45;
+  font-size: clamp(30px, 4vw, 43px);
+}
+
+.features-heading h2 span {
+  color: #9876d5;
+}
+
+.features-heading p {
+  margin-top: 15px;
+  color: #849088;
+  line-height: 1.7;
+}
+
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  padding: 32px 25px;
+  border: 1px solid #e9eee9;
+  border-radius: 18px;
+  background: #fafcf9;
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  background: #f1f8f3;
+  box-shadow: 0 15px 35px #354b4510;
+}
+
+.feature-card svg {
+  padding: 12px;
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  background: #e8f7f0;
+  color: #398b69;
+}
+
+.feature-card h3 {
+  margin-top: 20px;
+  color: #354b45;
+  font-size: 19px;
+}
+
+.feature-card p {
+  margin-top: 12px;
+  color: #849088;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-13px);
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 900px) {
+
+  .hero-section {
+    grid-template-columns: 1fr;
+    padding: 75px 6%;
+    text-align: center;
+  }
+
+  .hero-content h1,
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    margin-top: 15px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .hero-section {
+    padding: 60px 5%;
+    gap: 20px;
+  }
+
+  .hero-content h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    width: 100%;
+  }
+
+  .hero-stats {
+    gap: 15px;
+  }
+
+  .hero-stats div {
+    font-size: 11px;
+  }
+
+  .hero-visual {
+    min-height: 340px;
+  }
+
+  .image-demo-card {
+    max-width: 310px;
+  }
+
+  .demo-image {
+    min-height: 220px;
+  }
+
+  .demo-image-content {
+    width: 150px;
+    height: 150px;
+  }
+
+  .card-one {
+    left: -5px;
+    top: 10px;
+  }
+
+  .card-two {
+    right: -5px;
+    bottom: 10px;
+  }
+
+  .floating-card {
+    padding: 10px;
+    font-size: 10px;
+  }
+
+  .features-intro {
+    padding: 65px 5%;
+  }
+
+  .feature-cards {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+.hero-demo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 15px;
+}
+
+.demo-image {
+  height: 320px;
+  width: 100%;
+  padding: 15px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.demo-image img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.image-demo-card {
+  overflow: hidden;
+}

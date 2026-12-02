@@ -1,0 +1,24 @@
+
+.app-container {
+  min-height: 85vh;
+  padding: 100px 20px;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #eaf4ff,
+    #f5f0ff,
+    #ffffff
+  );
+}
+
+.app-container h1 {
+  color: #253858;
+  font-size: clamp(30px, 5vw, 52px);
+  margin-bottom: 15px;
+}
+
+.app-container p {
+  color: #64748b;
+  font-size: 17px;
+}
