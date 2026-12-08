@@ -1,276 +1,111 @@
 
-<!-- ═══════════════════════════════════════════════ -->
-<!--       MISSALPHA™ AI LABS — LUMEN EXPERIENCE      -->
-<!-- ═══════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,35:312E81,70:7C3AED,100:D8B4FE&height=260&section=header&text=LUMEN&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DESIGN%20BEYOND%20THE%20ORDINARY&descAlignY=65&descSize=18" alt="LUMEN"/>
+<!-- PREMIUM PROJECT HEADER -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Design+Beyond+the+Ordinary.;Everything+Moves+Like+Silk.;One+Page.+Four+Design+Universes.;Intelligent+Design.+Seamless+Motion.;Describe.+Design.+Experience." alt="LUMEN animated introduction"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,40:312E81,75:7C3AED,100:C4A46B&height=280&section=header&text=L%20U%20M%20E%20N&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=THE%20SILK%20EXPERIENCE&descSize=20&descAlignY=62" alt="LUMEN — The Silk Experience"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Design+Beyond+the+Ordinary.;Everything+Moves+Like+Silk.;One+Interface.+Four+Design+Universes.;Where+Creativity+Meets+Engineering." alt="LUMEN"/>
 
 <br/>
 
-### SILK LANDING EXPERIENCE
+### A NEW PERSPECTIVE ON DIGITAL EXPERIENCES
 
-**Intelligent Design · Creative Engineering · Seamless Motion**
+**Intelligent Design. Fluid Motion. Timeless Aesthetics.**
 
-A next-generation landing page experience exploring intelligent design,
-dynamic visual identities and fluid digital interactions.
+An experimental, motion-driven landing page that brings together
+creative engineering, dynamic design systems and intelligent interaction.
 
 <br/>
 
 <a href="https://silk-landing-tau.vercel.app">
-<img src="https://img.shields.io/badge/LAUNCH_LIVE_EXPERIENCE-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live Experience"/>
+<img src="https://img.shields.io/badge/EXPLORE_LIVE_EXPERIENCE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Experience"/>
 </a>
-
 <a href="https://github.com/MissAlpha-AI-Labs532/MissAlpha-AI-Labs-AI-Powered-Web-Development-100-Days-Challenge/tree/main/silk-landing/silk-landing">
-<img src="https://img.shields.io/badge/EXPLORE_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Creative_Coding-8B5CF6?style=flat-square" alt="Creative Coding"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=38BDF8" alt="CSS"/>
+<img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Creative_Engineering-18181B?style=flat-square&logoColor=white" alt="Creative Engineering"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/100_DAYS_CHALLENGE-MISSALPHA_AI_LABS-C4A46B?style=for-the-badge&labelColor=09090B" alt="100 Days Challenge"/>
+<sub>AN INNOVATION INITIATIVE BY</sub>
 
-<br/><br/>
+### MISSALPHA™ AI LABS
 
-[Overview](#overview) •
-[Experiences](#experience-modules) •
-[Themes](#four-design-universes) •
-[Architecture](#conceptual-architecture) •
-[Technology](#technology-stack) •
-[Quick Start](#quick-start) •
-[Roadmap](#innovation-roadmap)
+**AI-Powered Web Development — 100 Days Challenge**
 
 <br/>
 
+[Overview](#01--overview) ·
+[Features](#02--experience-engine) ·
+[Themes](#03--design-universes) ·
+[Architecture](#04--architecture) ·
+[Installation](#07--getting-started) ·
+[Roadmap](#10--innovation-roadmap)
+
 </div>
 
 ---
 
-## Overview
+## 01 — Overview
 
-> Design is not just what you see.
-> It is how an experience responds, moves and makes you feel.
+> **The best digital experiences are not simply viewed.
+> They are felt, explored and remembered.**
 
-**LUMEN — SILK Landing Experience** is a creative frontend project developed as part of the **MissAlpha™ AI Labs AI-Powered Web Development — 100 Days Challenge**.
+LUMEN, developed under the SILK Landing project, is a creative frontend experience exploring the intersection of modern web development, intelligent design and cinematic motion.
 
-The project explores a new approach to landing page design, combining intelligent theme selection, smooth motion, interactive visual elements and conversational navigation within a single digital experience.
+Built using core web technologies, the project transforms a traditional landing page into a dynamic environment where users can explore multiple visual identities, interact with motion-driven components and personalize their browsing experience.
 
-Instead of presenting a fixed visual identity, LUMEN allows users to explore multiple design environments and interact with the interface through natural-language commands.
+### Project Identity
 
-### The Creative Vision
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-<h3>01</h3>
-<h3>DESCRIBE</h3>
-
-Express a mood, aesthetic or design preference.
-
-</td>
-<td width="33%" align="center">
-
-<h3>02</h3>
-<h3>DESIGN</h3>
-
-Explore coordinated themes, typography and motion.
-
-</td>
-<td width="33%" align="center">
-
-<h3>03</h3>
-<h3>EXPERIENCE</h3>
-
-Interact with a fluid and immersive digital interface.
-
-</td>
-</tr>
-</table>
-
----
-
-## Live Experience
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:09090B,100:312E81&height=110&text=EVERYTHING%20MOVES%20LIKE%20SILK&fontSize=25&fontColor=E9D5FF" alt="Everything Moves Like Silk"/>
-
-<br/><br/>
-
-<a href="https://silk-landing-tau.vercel.app">
-<img src="https://img.shields.io/badge/EXPERIENCE_LUMEN_LIVE-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Experience LUMEN"/>
-</a>
-
-### [silk-landing-tau.vercel.app](https://silk-landing-tau.vercel.app)
-
-Explore directly in your browser.
-
-</div>
-
-| Project Information | Specification |
-|---|---|
-| Product identity | LUMEN |
-| Project name | SILK Landing |
+| Attribute | Specification |
+|:---|:---|
+| Product | LUMEN |
+| Project | SILK Landing Experience |
 | Organization | MissAlpha™ AI Labs |
 | Initiative | AI-Powered Web Development — 100 Days Challenge |
-| Category | Creative frontend development |
-| Interface | Dynamic multi-theme landing page |
-| Interaction | Motion, visual controls and conversational input |
-| Core technology | HTML, CSS and JavaScript |
-| Hosting | Vercel |
+| Domain | Creative Frontend Engineering |
+| Experience | Interactive, Motion-Driven Landing Page |
+| Core Stack | HTML, CSS, JavaScript |
+| Deployment | Vercel |
+| Live URL | [Launch LUMEN](https://silk-landing-tau.vercel.app) |
 
----
-
-## Experience Modules
+### Design Philosophy
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" align="center">
 
-<img src="https://img.shields.io/badge/01-MOTION-8B5CF6?style=for-the-badge&labelColor=09090B" alt="Motion"/>
+<h2>01</h2>
 
-<h3>Silk Scroll Experience</h3>
+<h3>INTELLIGENCE</h3>
 
-Fluid scrolling with an inertial motion effect designed to create a smooth browsing experience.
-
-<ul>
-<li>Eased scrolling</li>
-<li>Weighted motion</li>
-<li>Fluid page movement</li>
-<li>Continuous visual transitions</li>
-</ul>
+Design interfaces that respond to user preferences and interaction.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" align="center">
 
-<img src="https://img.shields.io/badge/02-INTELLIGENCE-C4A46B?style=for-the-badge&labelColor=09090B" alt="Intelligence"/>
+<h2>02</h2>
 
-<h3>AI Theme Picker</h3>
+<h3>FLUIDITY</h3>
 
-A natural-language design interface that allows users to describe their preferred visual mood.
-
-<ul>
-<li>Mood-based design input</li>
-<li>Theme selection</li>
-<li>Dynamic visual identity</li>
-<li>Interactive design exploration</li>
-</ul>
+Create seamless transitions and natural digital movement.
 
 </td>
-</tr>
+<td width="33%" align="center">
 
-<tr>
-<td width="50%" valign="top">
+<h2>03</h2>
 
-<img src="https://img.shields.io/badge/03-INTERACTION-8B5CF6?style=for-the-badge&labelColor=09090B" alt="Interaction"/>
+<h3>EXPRESSION</h3>
 
-<h3>Magnetic Buttons</h3>
-
-Responsive interface elements that introduce a sense of attraction and physical movement.
-
-<ul>
-<li>Pointer-based interaction</li>
-<li>Magnetic motion effects</li>
-<li>Interactive visual feedback</li>
-<li>Creative micro-interactions</li>
-</ul>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/04-SPATIAL_DESIGN-C4A46B?style=for-the-badge&labelColor=09090B" alt="Spatial Design"/>
-
-<h3>3D Tilt Cards</h3>
-
-Interactive cards that introduce visual depth through perspective-based movement.
-
-<ul>
-<li>Perspective transformations</li>
-<li>Interactive tilt effects</li>
-<li>Spatial interface design</li>
-<li>Dynamic visual feedback</li>
-</ul>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/05-VISUAL_ENGINE-8B5CF6?style=for-the-badge&labelColor=09090B" alt="Visual Engine"/>
-
-<h3>Live Particle Effects</h3>
-
-Animated background elements that enhance the atmosphere of the selected theme.
-
-<ul>
-<li>Dynamic particles</li>
-<li>Ambient visual effects</li>
-<li>Theme-specific atmosphere</li>
-<li>Motion-driven backgrounds</li>
-</ul>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/06-CONVERSATION-C4A46B?style=for-the-badge&labelColor=09090B" alt="Conversation"/>
-
-<h3>LUMEN Assistant</h3>
-
-A built-in conversational interface for exploring features and switching visual designs.
-
-<ul>
-<li>Interactive chat interface</li>
-<li>Design-related commands</li>
-<li>Theme switching</li>
-<li>Feature assistance</li>
-</ul>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/07-DEPTH-8B5CF6?style=for-the-badge&labelColor=09090B" alt="Depth"/>
-
-<h3>Parallax Experience</h3>
-
-Layered visual elements move at different speeds to create a sense of depth.
-
-<ul>
-<li>Scroll-driven movement</li>
-<li>Layered visual composition</li>
-<li>Spatial depth</li>
-<li>Cinematic atmosphere</li>
-</ul>
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/08-DESIGN_SYSTEM-C4A46B?style=for-the-badge&labelColor=09090B" alt="Design System"/>
-
-<h3>Dynamic Theme System</h3>
-
-Four coordinated visual environments within a single landing page.
-
-<ul>
-<li>Multiple visual identities</li>
-<li>Coordinated color systems</li>
-<li>Typography variations</li>
-<li>Dynamic background motion</li>
-</ul>
+Transform visual design into a personalized experience.
 
 </td>
 </tr>
@@ -278,11 +113,143 @@ Four coordinated visual environments within a single landing page.
 
 ---
 
-## Four Design Universes
+## 02 — Experience Engine
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>01 / Silk Motion</h3>
+
+<code>MOTION ENGINEERING</code>
+
+A fluid scrolling experience designed around smooth movement and visual continuity.
+
+- Inertial scrolling
+- Eased transitions
+- Continuous movement
+- Motion-driven navigation
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02 / Intelligent Theme Picker</h3>
+
+<code>ADAPTIVE DESIGN</code>
+
+A design interface that allows users to describe their preferred visual mood.
+
+- Natural-language input
+- Dynamic theme selection
+- Coordinated visual styles
+- Personalized exploration
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 / Magnetic Interactions</h3>
+
+<code>MICRO-INTERACTIONS</code>
+
+Interactive buttons that respond dynamically to pointer movement.
+
+- Magnetic attraction effects
+- Responsive visual feedback
+- Motion-based interactions
+- Interactive call-to-action elements
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 / Spatial Cards</h3>
+
+<code>3D PERSPECTIVE</code>
+
+Perspective-based cards that introduce depth into traditional frontend layouts.
+
+- Interactive tilt effects
+- Spatial transformations
+- Dynamic perspective
+- Immersive visual feedback
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>05 / Particle Environment</h3>
+
+<code>VISUAL ENGINEERING</code>
+
+Animated particles designed to enhance the atmosphere of the selected visual theme.
+
+- Dynamic backgrounds
+- Ambient visual movement
+- Theme-based atmosphere
+- Creative visual effects
+
+</td>
+<td width="50%" valign="top">
+
+<h3>06 / LUMEN Assistant</h3>
+
+<code>CONVERSATIONAL UI</code>
+
+A built-in conversational interface for exploring the experience.
+
+- Interactive chat
+- Design-related commands
+- Theme switching
+- Feature assistance
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>07 / Parallax Layers</h3>
+
+<code>SPATIAL MOTION</code>
+
+Layered visual movement that creates a sense of depth and cinematic composition.
+
+- Scroll-driven effects
+- Layered environments
+- Visual depth
+- Atmospheric transitions
+
+</td>
+<td width="50%" valign="top">
+
+<h3>08 / Dynamic Design System</h3>
+
+<code>THEME ARCHITECTURE</code>
+
+Multiple coordinated design identities within one digital experience.
+
+- Four visual environments
+- Dynamic color palettes
+- Typography variations
+- Coordinated visual effects
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 — Design Universes
 
 <div align="center">
 
-### ONE WEBSITE. FOUR VISUAL IDENTITIES.
+### ONE EXPERIENCE. FOUR DISTINCT IDENTITIES.
+
+Each visual environment explores a different creative direction.
 
 </div>
 
@@ -290,22 +257,28 @@ Four coordinated visual environments within a single landing page.
 <tr>
 <td width="50%" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:064E3B,50:0F766E,100:818CF8&height=120&text=AURORA&fontSize=35&fontColor=FFFFFF" alt="Aurora"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:022C22,45:0D9488,100:818CF8&height=150&text=AURORA&fontSize=36&fontColor=FFFFFF" alt="Aurora Theme"/>
 
-<h3>AURORA</h3>
+<h3>01 — AURORA</h3>
 
-Inspired by atmospheric light,
-fluid gradients and immersive environments.
+Atmospheric. Fluid. Immersive.
+
+Inspired by natural light and flowing gradients.
+
+<code>ATMOSPHERIC DESIGN</code>
 
 </td>
 <td width="50%" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:09090B,50:312E81,100:06B6D4&height=120&text=CYBER&fontSize=35&fontColor=FFFFFF" alt="Cyber"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:020617,50:312E81,100:06B6D4&height=150&text=CYBER&fontSize=36&fontColor=FFFFFF" alt="Cyber Theme"/>
 
-<h3>CYBER</h3>
+<h3>02 — CYBER</h3>
 
-A futuristic visual direction inspired
-by digital technology and neon aesthetics.
+Futuristic. Bold. Digital.
+
+Inspired by technology and neon environments.
+
+<code>FUTURISTIC DESIGN</code>
 
 </td>
 </tr>
@@ -313,277 +286,235 @@ by digital technology and neon aesthetics.
 <tr>
 <td width="50%" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:F5F5F4,100:D6D3D1&height=120&text=PAPER&fontSize=35&fontColor=292524" alt="Paper"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:FAFAF9,50:E7E5E4,100:A8A29E&height=150&text=PAPER&fontSize=36&fontColor=292524" alt="Paper Theme"/>
 
-<h3>PAPER</h3>
+<h3>03 — PAPER</h3>
 
-A clean editorial direction focused
-on simplicity and visual clarity.
+Minimal. Refined. Editorial.
+
+Inspired by contemporary editorial design.
+
+<code>MINIMAL DESIGN</code>
 
 </td>
 <td width="50%" align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:7C2D12,50:EA580C,100:FBBF24&height=120&text=SUNSET&fontSize=35&fontColor=FFFFFF" alt="Sunset"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:7C2D12,50:EA580C,100:FBBF24&height=150&text=SUNSET&fontSize=36&fontColor=FFFFFF" alt="Sunset Theme"/>
 
-<h3>SUNSET</h3>
+<h3>04 — SUNSET</h3>
 
-A warm visual direction inspired
-by cinematic evening colors.
+Warm. Expressive. Cinematic.
+
+Inspired by evening light and rich colors.
+
+<code>CINEMATIC DESIGN</code>
 
 </td>
 </tr>
 </table>
 
-> Theme banners are illustrative interpretations of the four design identities.
+<sub>Theme banners are illustrative representations of the design concepts.</sub>
 
 <div align="center">
 
+<br/>
+
 <a href="https://silk-landing-tau.vercel.app">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_FOUR_THEMES-8B5CF6?style=for-the-badge" alt="Explore Themes"/>
+<img src="https://img.shields.io/badge/DISCOVER_ALL_FOUR_UNIVERSES-7C3AED?style=for-the-badge" alt="Discover Themes"/>
 </a>
 
 </div>
 
 ---
 
-## Intelligent Design Workflow
+## 04 — Architecture
 
-```mermaid
-flowchart LR
-    A["Describe a Mood"] --> B["Design Input"]
-    B --> C["Theme Selection"]
-    C --> D["Visual Identity"]
-    D --> E["Colors and Typography"]
-    D --> F["Motion and Effects"]
-    E --> G["Landing Experience"]
-    F --> G
-
-    classDef accent fill:#8B5CF6,color:#FFFFFF,stroke:#A78BFA
-    class A,G accent
-```
-
-### Try These Design Prompts
-
-```text
-> Calm, minimal and editorial
-
-> Make it dark
-
-> Futuristic and technological
-
-> Warm and cinematic
-
-> Clean and professional
-```
-
-These are example inputs for exploring the design interface.
-The exact response depends on the application's implementation.
-
----
-
-## Conceptual Architecture
+### Conceptual Experience Architecture
 
 ```mermaid
 flowchart TD
+    U["User Experience"] --> L["LUMEN Interface"]
 
-    USER["User Interaction"] --> UI["LUMEN Interface"]
+    L --> D["Design System"]
+    L --> M["Motion System"]
+    L --> I["Interaction System"]
 
-    UI --> THEME["Theme Management"]
-    UI --> INPUT["Design Input"]
-    UI --> CHAT["LUMEN Assistant"]
-    UI --> MOTION["Motion Experience"]
+    D --> A["Aurora"]
+    D --> B["Cyber"]
+    D --> C["Paper"]
+    D --> S["Sunset"]
 
-    THEME --> A["Aurora"]
-    THEME --> B["Cyber"]
-    THEME --> C["Paper"]
-    THEME --> D["Sunset"]
+    M --> SC["Silk Scroll"]
+    M --> P["Particle Effects"]
+    M --> T["Parallax"]
 
-    INPUT --> THEME
-    CHAT --> THEME
+    I --> AI["Theme Picker"]
+    I --> CH["Chat Assistant"]
+    I --> MB["Magnetic Buttons"]
+    I --> TC["3D Tilt Cards"]
 
-    MOTION --> SCROLL["Inertial Scroll"]
-    MOTION --> TILT["3D Tilt Cards"]
-    MOTION --> MAGNET["Magnetic Buttons"]
-    MOTION --> PARTICLES["Particle Effects"]
-    MOTION --> PARALLAX["Parallax Layers"]
+    D --> R["Browser Rendering"]
+    M --> R
+    I --> R
 
-    THEME --> RENDER["Browser Rendering"]
-    MOTION --> RENDER
+    R --> E["Interactive Digital Experience"]
 
-    RENDER --> EXPERIENCE["Interactive Landing Page"]
-
-    classDef primary fill:#8B5CF6,color:#FFFFFF,stroke:#A78BFA
+    classDef primary fill:#7C3AED,color:#FFFFFF,stroke:#A78BFA
     classDef secondary fill:#18181B,color:#FFFFFF,stroke:#C4A46B
 
-    class UI,EXPERIENCE primary
-    class THEME,INPUT,CHAT,MOTION secondary
+    class L,E primary
+    class D,M,I secondary
 ```
 
-This diagram represents the conceptual organization of
-the visible experience rather than a verified source-level
-module or API architecture.
+The architecture illustrates the conceptual relationship
+between the application's visible design, motion and interaction systems.
+
+### Design Interaction Workflow
+
+```mermaid
+flowchart LR
+    A["User Input"] --> B["Design Selection"]
+    B --> C["Theme Configuration"]
+    C --> D["Visual Update"]
+    D --> E["Personalized Experience"]
+
+    style A fill:#7C3AED,color:#FFFFFF
+    style E fill:#C4A46B,color:#18181B
+```
 
 ---
 
-## Technology Stack
+## 05 — Technology Ecosystem
 
 <div align="center">
 
-### BUILT WITH THE FUNDAMENTALS OF THE WEB
+### BUILT WITH THE FUNDAMENTALS. DESIGNED FOR THE FUTURE.
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js&perline=3" alt="Core Technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&perline=3" alt="Frontend Technologies"/>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&perline=4" alt="Development Tools"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Vanilla_JavaScript-09090B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Creative_CSS-09090B?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS"/>
-<img src="https://img.shields.io/badge/Browser_APIs-09090B?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="Browser APIs"/>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&perline=4" alt="Development Ecosystem"/>
 
 </div>
 
-| Technology | Application |
-|---|---|
-| HTML5 | Semantic page structure |
-| CSS3 | Layout, styling and visual identities |
-| JavaScript | Interactive application behavior |
-| CSS transforms | Perspective and motion effects |
-| Browser rendering | Visual interaction and animation |
-| Git | Version control |
-| GitHub | Source code management |
-| Vercel | Website hosting |
+<br/>
+
+| Engineering Layer | Technology | Application |
+|:---|:---|:---|
+| Structure | HTML5 | Semantic interface structure |
+| Presentation | CSS3 | Layout and visual design |
+| Application Logic | JavaScript | Dynamic interaction |
+| Spatial Effects | CSS Transforms | Perspective and tilt |
+| Motion | Browser Animation | Dynamic visual effects |
+| Interaction | DOM Events | User-driven behavior |
+| Version Control | Git | Source management |
+| Collaboration | GitHub | Repository management |
+| Deployment | Vercel | Website hosting |
+
+### Engineering Focus
+
+```text
+CREATIVE FRONTEND ENGINEERING
+│
+├── Visual Design Systems
+├── Dynamic Theme Management
+├── Motion and Animation
+├── Interactive User Interfaces
+├── Perspective Transformations
+├── Conversational Interaction
+└── Web Deployment
+```
 
 ---
 
-## Visual Design Philosophy
+## 06 — Visual Identity
+
+The documentation uses a sophisticated editorial technology
+aesthetic inspired by contemporary digital products.
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/OBSIDIAN-09090B?style=for-the-badge" alt="Obsidian"/>
-<img src="https://img.shields.io/badge/DEEP_INDIGO-312E81?style=for-the-badge" alt="Deep Indigo"/>
-<img src="https://img.shields.io/badge/ROYAL_VIOLET-8B5CF6?style=for-the-badge" alt="Royal Violet"/>
-<img src="https://img.shields.io/badge/SOFT_LAVENDER-D8B4FE?style=for-the-badge" alt="Lavender"/>
-<img src="https://img.shields.io/badge/CHAMPAGNE_GOLD-C4A46B?style=for-the-badge" alt="Champagne Gold"/>
+<img src="https://img.shields.io/badge/INDIGO-312E81?style=for-the-badge" alt="Indigo"/>
+<img src="https://img.shields.io/badge/VIOLET-7C3AED?style=for-the-badge" alt="Violet"/>
+<img src="https://img.shields.io/badge/LAVENDER-D8B4FE?style=for-the-badge" alt="Lavender"/>
+<img src="https://img.shields.io/badge/CHAMPAGNE-C4A46B?style=for-the-badge" alt="Champagne"/>
+<img src="https://img.shields.io/badge/IVORY-F5F5F4?style=for-the-badge" alt="Ivory"/>
 
 </div>
 
-The README's visual identity reflects a premium,
-technology-driven editorial aesthetic.
+| Color | Hex Code | Creative Purpose |
+|:---|:---|:---|
+| Obsidian | `#09090B` | Premium dark foundation |
+| Deep Indigo | `#312E81` | Visual depth |
+| Royal Violet | `#7C3AED` | Technology accent |
+| Soft Lavender | `#D8B4FE` | Subtle highlights |
+| Champagne Gold | `#C4A46B` | Editorial elegance |
+| Ivory | `#F5F5F4` | Visual contrast |
 
-| Design Principle | Creative Direction |
-|---|---|
-| Fluidity | Smooth visual movement |
-| Depth | Perspective and layered motion |
-| Intelligence | Natural-language design interaction |
-| Adaptability | Multiple coordinated themes |
-| Minimalism | Focused visual hierarchy |
-| Engagement | Responsive micro-interactions |
-| Atmosphere | Animated backgrounds and particles |
+### Core Design Principles
 
----
-
-## Creative Engineering Highlights
-
-<table>
-<tr>
-<td width="50%">
-
-<h3>Motion Engineering</h3>
-
-<ul>
-<li>Inertial scrolling</li>
-<li>Parallax movement</li>
-<li>Magnetic interactions</li>
-<li>Animated visual transitions</li>
-</ul>
-
-</td>
-<td width="50%">
-
-<h3>Frontend Engineering</h3>
-
-<ul>
-<li>DOM interaction</li>
-<li>Dynamic interface states</li>
-<li>Theme-based design</li>
-<li>Event-driven behavior</li>
-</ul>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<h3>Human-Computer Interaction</h3>
-
-<ul>
-<li>Conversational controls</li>
-<li>Natural-language input</li>
-<li>Visual feedback</li>
-<li>Interactive design selection</li>
-</ul>
-
-</td>
-<td>
-
-<h3>Creative Development</h3>
-
-<ul>
-<li>Visual storytelling</li>
-<li>Spatial interface effects</li>
-<li>Dynamic color systems</li>
-<li>Digital experience design</li>
-</ul>
-
-</td>
-</tr>
-</table>
+- Intentional visual hierarchy
+- Cinematic motion
+- Minimal visual clutter
+- Spatial depth
+- Coordinated color systems
+- Responsive micro-interactions
+- Personalized design exploration
 
 ---
 
-## Quick Start
+## 07 — Getting Started
 
-### Clone the Challenge Repository
+<details open>
+<summary><b>Local Development</b></summary>
+
+<br/>
+
+### Prerequisites
+
+- Git
+- Visual Studio Code or another code editor
+- A modern web browser
+- Local development server
+
+### Clone the Repository
 
 ```bash
 git clone https://github.com/MissAlpha-AI-Labs532/MissAlpha-AI-Labs-AI-Powered-Web-Development-100-Days-Challenge.git
 ```
 
-### Navigate to the Project
+### Navigate to SILK Landing
 
 ```bash
 cd MissAlpha-AI-Labs-AI-Powered-Web-Development-100-Days-Challenge
 cd silk-landing/silk-landing
 ```
 
-### Open the Project
+### Open in VS Code
 
 ```bash
 code .
 ```
 
-Inspect the project files and open its HTML entry point
-using a local development server.
+For a standalone HTML implementation, open the HTML entry
+point using the VS Code Live Server extension.
 
-For a standalone static HTML project, the VS Code Live Server
-extension can be used to preview the application.
+Follow any additional setup instructions provided in the
+project directory if dependencies are required.
 
-If the repository includes a package.json or additional setup
-instructions, follow those project-specific requirements.
+</details>
 
 ---
 
-## Deployment
+## 08 — Deployment
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=github,vercel" alt="Deployment Tools"/>
+<img src="https://skillicons.dev/icons?i=github,vercel" alt="Deployment Ecosystem"/>
 
 ### FROM CREATIVE CODE TO LIVE EXPERIENCE
 
@@ -591,69 +522,81 @@ instructions, follow those project-specific requirements.
 
 ```mermaid
 flowchart LR
-    A["Local Development"] --> B["Git Commit"]
-    B --> C["GitHub Repository"]
-    C --> D["Vercel Deployment"]
-    D --> E["Live Website"]
+    A["Development"] --> B["Git Commit"]
+    B --> C["GitHub"]
+    C --> D["Vercel"]
+    D --> E["Production Website"]
 
     style C fill:#181717,color:#FFFFFF
-    style D fill:#000000,color:#FFFFFF
-    style E fill:#8B5CF6,color:#FFFFFF
+    style D fill:#09090B,color:#FFFFFF
+    style E fill:#7C3AED,color:#FFFFFF
 ```
 
-| Deployment Information | Details |
-|---|---|
-| Source management | GitHub |
-| Hosting platform | Vercel |
-| Project directory | silk-landing/silk-landing |
-| Application type | Frontend web experience |
-| Production URL | https://silk-landing-tau.vercel.app |
+| Deployment Parameter | Information |
+|:---|:---|
+| Platform | Vercel |
+| Source Repository | GitHub |
+| Project Directory | `silk-landing/silk-landing` |
+| Application Type | Creative Frontend Experience |
+| Live Website | [silk-landing-tau.vercel.app](https://silk-landing-tau.vercel.app) |
 
 <div align="center">
 
 <a href="https://silk-landing-tau.vercel.app">
-<img src="https://img.shields.io/badge/VIEW_PRODUCTION_WEBSITE-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Production Website"/>
+<img src="https://img.shields.io/badge/VIEW_LIVE_DEPLOYMENT-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Deployment"/>
 </a>
 
 </div>
 
 ---
 
-## Performance and Quality
+## 09 — Engineering Excellence
 
-The project explores fluid motion and lightweight
-frontend development using core web technologies.
+### Technical Exploration
 
-Recommended validation areas:
+| Engineering Discipline | Practical Exploration |
+|:---|:---|
+| Creative Coding | Dynamic digital experiences |
+| Frontend Engineering | Interactive interface architecture |
+| Motion Design | Fluid scrolling and transitions |
+| Human-Computer Interaction | Conversational design controls |
+| Spatial Design | Perspective-based visual elements |
+| Design Systems | Multiple coordinated themes |
+| Software Development | Modular interaction logic |
+| Deployment | Production website hosting |
 
-- Desktop and mobile compatibility
-- Browser rendering performance
-- Animation smoothness
-- Keyboard accessibility
-- Reduced-motion preferences
-- Theme switching reliability
-- Natural-language interaction behavior
-- Page loading performance
+### Quality and Performance
 
-### Benchmarking
+<details>
+<summary><b>Expand quality assurance framework</b></summary>
 
-| Metric | Verification |
-|---|---|
-| Lighthouse Performance | Pending independent testing |
-| Accessibility | Pending independent testing |
-| Best Practices | Pending independent testing |
-| SEO | Pending independent testing |
-| Average Frame Rate | Device-dependent |
-| Cross-Browser Compatibility | Pending verification |
+<br/>
 
-Performance scores should be recorded only after
-running actual browser audits.
+| Validation Area | Verification |
+|:---|:---|
+| Desktop Compatibility | Pending formal testing |
+| Mobile Compatibility | Pending formal testing |
+| Browser Compatibility | Pending formal testing |
+| Lighthouse Performance | Pending measurement |
+| Accessibility | Pending audit |
+| Theme Switching | Requires functional testing |
+| Animation Performance | Device-dependent |
+| Conversational Controls | Requires functional testing |
+
+Performance and accessibility scores should be published
+only after completing actual browser audits.
+
+</details>
 
 ---
 
-## Innovation Roadmap
+## 10 — Innovation Roadmap
 
-> Exploring the next generation of intelligent web experiences.
+<div align="center">
+
+### THE NEXT CHAPTER OF INTELLIGENT DESIGN
+
+</div>
 
 ```mermaid
 flowchart TD
@@ -661,159 +604,179 @@ flowchart TD
     A --> C["Creative Motion"]
     A --> D["Developer Experience"]
 
-    B --> E["Expanded Theme Library"]
-    B --> F["Advanced Prompt Interpretation"]
+    B --> B1["Expanded Theme Library"]
+    B --> B2["Advanced Prompt Interpretation"]
+    B --> B3["Custom Palette Generation"]
 
-    C --> G["Advanced Visual Effects"]
-    C --> H["Adaptive Motion"]
+    C --> C1["Advanced Visual Effects"]
+    C --> C2["Adaptive Motion"]
+    C --> C3["Additional Particle Systems"]
 
-    D --> I["Theme Export Improvements"]
-    D --> J["Reusable Design Components"]
-    D --> K["Accessibility Enhancements"]
+    D --> D1["Reusable Components"]
+    D --> D2["Accessibility Improvements"]
+    D --> D3["Theme Export Enhancements"]
 
-    style A fill:#8B5CF6,color:#FFFFFF
+    classDef primary fill:#7C3AED,color:#FFFFFF
+    class A primary
 ```
 
-### Future Exploration
+### Future Development
 
-- [ ] Expanded visual theme library
-- [ ] Advanced prompt interpretation
+- [ ] Expanded theme library
 - [ ] Custom color palette generation
-- [ ] User-defined typography systems
-- [ ] Additional particle environments
-- [ ] Advanced motion presets
-- [ ] Reusable design components
-- [ ] Theme export improvements
-- [ ] Accessibility enhancements
+- [ ] Advanced prompt interpretation
+- [ ] Personalized typography systems
+- [ ] Additional motion presets
+- [ ] Reusable interface components
+- [ ] Advanced theme export
+- [ ] Accessibility improvements
 - [ ] Performance benchmarking
+- [ ] Cross-browser optimization
 
-These are proposed future enhancements,
-not claims of currently implemented functionality.
+These are proposed future development directions,
+not currently verified features.
 
 ---
 
-## Technical Transparency
+## 11 — Technical Transparency
 
 <details>
-<summary><b>Read implementation and compatibility notes</b></summary>
+<summary><b>Implementation notes and limitations</b></summary>
 
 <br/>
 
-- LUMEN is a creative frontend engineering project.
+LUMEN is an experimental frontend engineering project
+created for practical learning and creative exploration.
+
 - The interface presents AI-assisted design functionality.
-- The underlying AI model, provider and implementation
-  have not been documented here.
-- Motion performance depends on browser and device capabilities.
-- Perspective-based card effects are not necessarily
-  equivalent to a dedicated 3D rendering engine.
-- Theme banner colors in this README are illustrative.
-- Performance scores require independent measurement.
+- The underlying AI model and provider are not documented here.
+- Perspective effects do not necessarily require a dedicated 3D engine.
+- Animation performance depends on browser and hardware capabilities.
+- Theme illustrations in this README are conceptual.
+- Performance and accessibility metrics require independent testing.
+- Architecture diagrams represent conceptual experience organization.
 
 </details>
 
 ---
 
-## Learning Outcomes
-
-This project explores practical concepts in:
-
-- HTML, CSS and JavaScript development
-- Interactive landing page engineering
-- Creative coding
-- Dynamic theme management
-- Event-driven interfaces
-- Animation and motion design
-- Perspective transformations
-- Natural-language design interaction
-- Frontend deployment
-- Professional project documentation
-
----
-
-## 100 Days Challenge
+## 12 — The 100 Days Challenge
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:09090B,50:18181B,100:312E81&height=130&text=100%20DAYS%20OF%20INNOVATION&fontSize=30&fontColor=FFFFFF" alt="100 Days of Innovation"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:09090B,50:18181B,100:312E81&height=150&text=100%20DAYS.%20ENDLESS%20POSSIBILITIES.&fontSize=29&fontColor=FFFFFF" alt="100 Days Challenge"/>
 
-### MISSALPHA™ AI LABS
+<br/>
 
-**AI-POWERED WEB DEVELOPMENT — 100 DAYS CHALLENGE**
+### AI-POWERED WEB DEVELOPMENT
 
-Learn. Build. Innovate. Lead.
+**100 Days of Learning, Building and Innovation**
 
 </div>
 
-The challenge explores modern web development,
-creative frontend engineering and AI-assisted
-software development through practical projects.
+The MissAlpha™ AI Labs 100 Days Challenge is a practical
+development initiative focused on exploring modern web
+technologies, AI-assisted development and creative
+software engineering through hands-on projects.
 
-### Core Focus Areas
+<table>
+<tr>
+<td width="25%" align="center">
 
-| Domain | Focus |
-|---|---|
-| Web Development | Modern frontend experiences |
-| Artificial Intelligence | AI-assisted development |
-| Creative Engineering | Innovative digital interfaces |
-| UI/UX Design | Professional user experiences |
-| Software Development | Practical implementation |
-| Deployment | Live portfolio-ready projects |
+<h3>LEARN</h3>
+
+Explore modern technologies.
+
+</td>
+<td width="25%" align="center">
+
+<h3>BUILD</h3>
+
+Develop practical projects.
+
+</td>
+<td width="25%" align="center">
+
+<h3>INNOVATE</h3>
+
+Experiment with new ideas.
+
+</td>
+<td width="25%" align="center">
+
+<h3>LEAD</h3>
+
+Create meaningful digital experiences.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
 <a href="https://github.com/MissAlpha-AI-Labs532/MissAlpha-AI-Labs-AI-Powered-Web-Development-100-Days-Challenge">
-<img src="https://img.shields.io/badge/EXPLORE_100_DAYS_CHALLENGE-C4A46B?style=for-the-badge&logo=github&logoColor=black" alt="100 Days Challenge"/>
+<img src="https://img.shields.io/badge/EXPLORE_THE_100_DAYS_CHALLENGE-C4A46B?style=for-the-badge&logo=github&logoColor=black" alt="100 Days Challenge"/>
 </a>
 
 </div>
 
 ---
 
-## Organization
+## 13 — Organization
 
 <div align="center">
 
 <a href="https://github.com/MissAlpha-AI-Labs532">
-<img src="https://github.com/MissAlpha-AI-Labs532.png" width="110" alt="MissAlpha AI Labs GitHub avatar"/>
+<img src="https://github.com/MissAlpha-AI-Labs532.png" width="120" alt="MissAlpha AI Labs GitHub Avatar"/>
 </a>
 
-<h2>MissAlpha™ AI Labs</h2>
+<h1>MissAlpha™ AI Labs</h1>
 
 **Empowering People & Businesses Through Artificial Intelligence**
 
-Artificial Intelligence · Software Engineering ·
-Web Development · Innovation · Education
+Artificial Intelligence · Software Development ·
+Creative Engineering · Automation · Education
 
 <br/>
 
-<a href="https://github.com/MissAlpha-AI-Labs532">
-<img src="https://img.shields.io/badge/GitHub-MissAlpha_AI_Labs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Organization"/>
-</a>
+**Learn. Build. Innovate. Lead.**
+
+<br/>
 
 <a href="https://missalphaailabs.com">
-<img src="https://img.shields.io/badge/Official_Website-MissAlpha_AI_Labs-C4A46B?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Official Website"/>
+<img src="https://img.shields.io/badge/OFFICIAL_WEBSITE-18181B?style=for-the-badge&logo=googlechrome&logoColor=C4A46B" alt="Official Website"/>
+</a>
+
+<a href="https://github.com/MissAlpha-AI-Labs532">
+<img src="https://img.shields.io/badge/GITHUB_ORGANIZATION-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Organization"/>
 </a>
 
 <a href="https://silk-landing-tau.vercel.app">
-<img src="https://img.shields.io/badge/Live_Project-LUMEN-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="LUMEN"/>
+<img src="https://img.shields.io/badge/LIVE_PROJECT-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Project"/>
 </a>
 
 </div>
 
 ---
 
-## Support the Challenge
+## 14 — Repository Insights
 
 <div align="center">
 
-If you appreciate creative engineering and innovative
-web development, consider starring the challenge repository.
+<img src="https://img.shields.io/github/stars/MissAlpha-AI-Labs532/MissAlpha-AI-Labs-AI-Powered-Web-Development-100-Days-Challenge?style=for-the-badge&color=C4A46B&labelColor=18181B" alt="Stars"/>
 
-<a href="https://github.com/MissAlpha-AI-Labs532/MissAlpha-AI-Labs-AI-Powered-Web-Development-100-Days-Challenge">
-<img src="https://img.shields.io/github/stars/MissAlpha-AI-Labs532/MissAlpha-AI-Labs-AI-Powered-Web-Development-100-Days-Challenge?style=for-the-badge&logo=github&color=C4A46B&labelColor=09090B" alt="Challenge Repository Stars"/>
-</a>
+<img src="https://img.shields.io/github/forks/MissAlpha-AI-Labs532/MissAlpha-AI-Labs-AI-Powered-Web-Development-100-Days-Challenge?style=for-the-badge&color=7C3AED&labelColor=18181B" alt="Forks"/>
 
-<sub>Stars represent the parent challenge repository.</sub>
+<img src="https://img.shields.io/github/last-commit/MissAlpha-AI-Labs532/MissAlpha-AI-Labs-AI-Powered-Web-Development-100-Days-Challenge?style=for-the-badge&color=C4A46B&labelColor=18181B" alt="Last Commit"/>
+
+<br/><br/>
+
+<sub>Live statistics represent the complete 100 Days Challenge repository.</sub>
+
+<br/><br/>
+
+If you appreciate this initiative, consider supporting
+the challenge by starring the repository.
 
 </div>
 
@@ -821,28 +784,30 @@ web development, consider starring the challenge repository.
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:09090B,50:312E81,100:8B5CF6&height=120&text=DESIGN.%20BUILD.%20INNOVATE.&fontSize=30&fontColor=FFFFFF" alt="Design Build Innovate"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:09090B,50:312E81,100:7C3AED&height=130&text=DESIGN%20WITHOUT%20LIMITS.&fontSize=32&fontColor=FFFFFF" alt="Design Without Limits"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Everything+Moves+Like+Silk.;Design+Beyond+the+Ordinary.;Learn.+Build.+Innovate.+Lead.;MissAlpha+AI+Labs." alt="Closing message"/>
+### THE FUTURE BELONGS TO THOSE WHO BUILD IT.
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=23&duration=3000&pause=1000&color=C4A46B&center=true&vCenter=true&width=650&lines=Learn.+Build.+Innovate.+Lead.;Everything+Moves+Like+Silk.;Powered+by+MissAlpha+AI+Labs." alt="MissAlpha AI Labs"/>
+
+<br/><br/>
 
 <a href="https://silk-landing-tau.vercel.app">
-<img src="https://img.shields.io/badge/ENTER_THE_LUMEN_EXPERIENCE-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Enter LUMEN"/>
+<img src="https://img.shields.io/badge/ENTER_THE_LUMEN_EXPERIENCE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Enter LUMEN"/>
 </a>
 
 <br/><br/>
 
-**A Creative Engineering Initiative by MissAlpha™ AI Labs**
+**Engineered with creativity. Built with purpose.**
 
-<sub>AI-Powered Web Development — 100 Days Challenge</sub>
+<sub>MissAlpha™ AI Labs — AI-Powered Web Development 100 Days Challenge</sub>
 
 <br/>
 
 <sub>© 2026 MissAlpha™ AI Labs</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:8B5CF6&height=130&section=footer" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=140&section=footer" alt=""/>
 
 </div>
