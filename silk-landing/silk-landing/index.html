@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="aurora">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen — AI that designs your landing page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=Syne:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="progress" id="progress"></div>
+
+<header class="nav">
+  <a href="#top" class="logo">Lumen</a>
+  <nav class="themes" aria-label="Choose a design">
+    <button data-set="aurora" class="on">Aurora</button>
+    <button data-set="cyber">Cyber</button>
+    <button data-set="paper">Paper</button>
+    <button data-set="sunset">Sunset</button>
+  </nav>
+</header>
+
+<main id="smooth">
+  <section class="hero" id="top">
+    <p class="badge" data-reveal>Now with live AI design</p>
+    <h1 data-reveal>Build pages that <span id="type"></span></h1>
+    <p class="lead" data-reveal>Describe a mood. Lumen picks the layout, colour and motion, and you export clean HTML, CSS and JS.</p>
+    <form class="prompt" id="promptForm" data-reveal>
+      <input id="promptInput" placeholder="Try: calm, minimal, editorial" aria-label="Describe your design">
+      <button class="btn magnetic" type="submit">Generate design</button>
+    </form>
+    <p class="hint" id="hint" aria-live="polite">Four designs live on this page. Use the switcher above, or ask the AI.</p>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div><span>Silk scroll</span><span>Magnetic buttons</span><span>3D tilt cards</span><span>Live particles</span><span>AI theme picker</span><span>Chat assistant</span><span>Silk scroll</span><span>Magnetic buttons</span><span>3D tilt cards</span><span>Live particles</span><span>AI theme picker</span><span>Chat assistant</span></div></div>
+
+  <section class="sec" id="features">
+    <h2 data-reveal>Everything moves like silk</h2>
+    <div class="grid">
+      <article class="card tilt" data-reveal><h3>Inertial scrolling</h3><p>The whole page glides with eased, weighted motion instead of jumping.</p></article>
+      <article class="card tilt" data-reveal><h3>Four complete designs</h3><p>Colour, type, shape and background animation change together, instantly.</p></article>
+      <article class="card tilt" data-reveal><h3>AI theme picker</h3><p>Type a feeling and the page rewrites itself to match it.</p></article>
+      <article class="card tilt" data-reveal><h3>Built-in assistant</h3><p>A chat helper answers questions and can switch designs for you.</p></article>
+    </div>
+  </section>
+
+  <section class="sec stats" id="stats">
+    <div data-reveal><b data-count="98">0</b><span>Lighthouse score</span></div>
+    <div data-reveal><b data-count="4">0</b><span>Designs in one page</span></div>
+    <div data-reveal><b data-count="60">0</b><span>Frames per second</span></div>
+    <div data-reveal><b data-count="0">0</b><span>Dependencies</span></div>
+  </section>
+
+  <section class="sec parallax" id="show">
+    <h2 data-reveal>Depth you can feel</h2>
+    <div class="orbs"><i data-speed="0.12"></i><i data-speed="-0.08"></i><i data-speed="0.2"></i></div>
+    <p class="lead" data-reveal>Shapes drift at different speeds as you scroll, so the page has layers.</p>
+  </section>
+
+  <section class="sec cta" id="start">
+    <h2 data-reveal>Pick a design and ship it</h2>
+    <a href="#top" class="btn magnetic" data-reveal>Start with Lumen</a>
+  </section>
+  <footer>© 2026 Lumen. Built with plain HTML, CSS and JavaScript.</footer>
+</main>
+
+<button class="chat-fab magnetic" id="chatFab" aria-label="Open AI assistant">AI</button>
+<aside class="chat" id="chat" aria-label="AI assistant">
+  <div class="chat-head">Lumen assistant <button id="chatClose" aria-label="Close">×</button></div>
+  <div class="chat-body" id="chatBody" aria-live="polite"><div class="msg bot">Hi! Ask about features, or say “make it dark” to change the design.</div></div>
+  <form id="chatForm"><input id="chatInput" placeholder="Type a message" aria-label="Message"><button>Send</button></form>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
